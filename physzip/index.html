@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhysZip Field Guide</title>
+<style>body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1.15rem/1.5 Georgia,serif;color:#211e1b;background:#faf8f2}h1,h2{color:#682d35}a{color:#203d78}li{margin-bottom:1rem}li p{margin:.25rem 0}</style>
+<h1>PhysZip Field Guide</h1><p>Find published tools for doing physics with AI. Open the <a href="https://phys.zip/fieldguide">searchable guide</a> to compare papers, citations, and code.</p>
+<main id="entries"></main>
+<script>
+(async()=>{
+ const root=document.getElementById('entries');
+ try{
+  const data=await (await fetch('./fieldguide.json')).json();
+  for(const group of [...new Set(data.entries.map(e=>e.category))]){
+   const h=document.createElement('h2');h.textContent=group;root.append(h);
+   const list=document.createElement('ul');root.append(list);
+   for(const e of data.entries.filter(row=>row.category===group)){
+    const item=document.createElement('li'),name=document.createElement('strong'),note=document.createElement('p');name.textContent=e.name;note.textContent=e.description;item.append(name,note);
+    const url=e.arxiv?'https://arxiv.org/abs/'+e.arxiv:e.links?.[0]?.url;
+    if(url && new URL(url).protocol==='https:'){const a=document.createElement('a');a.href=url;a.textContent=e.arxiv?'arXiv '+e.arxiv:'Source';item.append(a);}
+    list.append(item);
+   }
+  }
+ }catch{root.textContent='The complete catalog is available at the searchable guide above.'}
+})();
+</script></html>
