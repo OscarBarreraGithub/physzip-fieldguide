@@ -40,7 +40,9 @@
       "published": "2026-11-27",
       "citations": 0,
       "openalex": "https://openalex.org/W7242013904",
-      "citations_checked": "2026-12-03"
+      "citations_checked": "2026-12-03",
+      "stars": 0,
+      "stars_checked": "2026-12-03"
     },
     {
       "name": "AdsMind",
@@ -187,7 +189,9 @@
       "published": "2026-11-25",
       "citations": 0,
       "openalex": "https://openalex.org/W7240064712",
-      "citations_checked": "2026-12-03"
+      "citations_checked": "2026-12-03",
+      "stars": 2,
+      "stars_checked": "2026-12-03"
     },
     {
       "name": "AI CFD Scientist",
@@ -689,7 +693,9 @@
       "published": "2026-12-01",
       "citations": 0,
       "openalex": "https://openalex.org/W7242286241",
-      "citations_checked": "2026-12-03"
+      "citations_checked": "2026-12-03",
+      "stars": 2,
+      "stars_checked": "2026-12-03"
     },
     {
       "name": "CorsikaAgent",
@@ -1335,7 +1341,9 @@
       "published": "2026-11-24",
       "citations": 1,
       "openalex": "https://openalex.org/W7240082772",
-      "citations_checked": "2026-12-03"
+      "citations_checked": "2026-12-03",
+      "stars": 0,
+      "stars_checked": "2026-12-03"
     },
     {
       "name": "Lightfall",
@@ -1546,7 +1554,9 @@
       "published": "2026-05-09",
       "citations": 9,
       "openalex": "https://openalex.org/W7160909247",
-      "citations_checked": "2026-12-03"
+      "citations_checked": "2026-12-03",
+      "stars": 0,
+      "stars_checked": "2026-12-03"
     },
     {
       "name": "MechAgents",
@@ -1898,7 +1908,9 @@
       "published": "2026-11-25",
       "citations": 0,
       "openalex": "https://openalex.org/W7240047333",
-      "citations_checked": "2026-12-03"
+      "citations_checked": "2026-12-03",
+      "stars": 1,
+      "stars_checked": "2026-12-03"
     },
     {
       "name": "PhIDO",
@@ -2090,7 +2102,7 @@
       "name": "ProbeAudit",
       "category": "Benchmarks",
       "arxiv": "2610.01819",
-      "repo": "XinqiuLi/ProbeAudit",
+      "repo": null,
       "description": "Audit whether a research agent had enough evidence to choose its next experiment, separately from whether its final conclusion happened to be right. Matched-seed confidence bounds label proposed probes as supported, contradicted or unresolved and account for the cost of resolving uncertainty.",
       "published": "2026-10-01",
       "citations": 0,
