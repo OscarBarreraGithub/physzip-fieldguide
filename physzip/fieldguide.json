@@ -32,6 +32,17 @@
       "stars_checked": "2026-12-03"
     },
     {
+      "name": "ADROIT",
+      "category": "Computation & experiments",
+      "arxiv": "2611.38197",
+      "repo": "jamesunwin/ADROIT",
+      "description": "Build a dark-matter model, fit it to a signal and test it against relic-density, collider and direct- or indirect-detection constraints. Deterministic analysis tools perform the numerical checks while agents help prepare models, inputs and literature context.",
+      "published": "2026-11-27",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7242013904",
+      "citations_checked": "2026-12-03"
+    },
+    {
       "name": "AdsMind",
       "category": "Computation & experiments",
       "arxiv": "2606.19152",
@@ -53,6 +64,23 @@
       "published": "2026-08-25",
       "openalex": "https://openalex.org/W7204554000",
       "citations": 1,
+      "citations_checked": "2026-12-03"
+    },
+    {
+      "name": "Agent4MR",
+      "category": "Computation & experiments",
+      "arxiv": "2604.13282",
+      "repo": null,
+      "description": "Develop a PyPulseq MRI sequence with feedback on timing, k-space coverage and other physical constraints. The paper compares the validation loop with context-only models and a human sequence developer.",
+      "links": [
+        {
+          "label": "Author article",
+          "url": "https://www.mr-physik.med.fau.de/en/2026/04/23/agent4mr-autoresearch/"
+        }
+      ],
+      "published": "2026-04-14",
+      "citations": 8,
+      "openalex": "https://openalex.org/W7154601914",
       "citations_checked": "2026-12-03"
     },
     {
@@ -151,6 +179,17 @@
       "stars_checked": "2026-12-03"
     },
     {
+      "name": "AI Buckingham",
+      "category": "Research agents",
+      "arxiv": "2611.33961",
+      "repo": "ChengAo21/ai-buckingham",
+      "description": "Search observational data for dimensionless groups and regime-dependent scaling laws. Symbolic checks, gradient-based regime identification and mutual information make each proposed representation testable.",
+      "published": "2026-11-25",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7240064712",
+      "citations_checked": "2026-12-03"
+    },
+    {
       "name": "AI CFD Scientist",
       "category": "Computation & experiments",
       "arxiv": "2605.06607",
@@ -219,6 +258,17 @@
       "citations_checked": "2026-12-03",
       "stars": 0,
       "stars_checked": "2026-12-03"
+    },
+    {
+      "name": "Aqueous transition-state agents",
+      "category": "Research agents",
+      "arxiv": "2611.38099",
+      "repo": null,
+      "description": "Construct candidate transition states for reactions in water, then require an independent first-principles reaction-path check. The study compares computed barriers with 97 expert-built reactions under the same DFT and solvation protocol.",
+      "published": "2026-11-27",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7241990941",
+      "citations_checked": "2026-12-03"
     },
     {
       "name": "ASAS-SN light-curve triage",
@@ -498,6 +548,17 @@
       "citations_checked": "2026-12-03"
     },
     {
+      "name": "Climate-emulator weight editing",
+      "category": "Computation & experiments",
+      "arxiv": "2611.41428",
+      "repo": null,
+      "description": "Map which weight groups drive the output of weather and climate emulators, then test targeted edits in multi-year runs. The paper reports fixes for instability or temperature bias in NeuralGCM, DLESyM and Pangu-Weather without retraining the models.",
+      "published": "2026-11-30",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7241961426",
+      "citations_checked": "2026-12-03"
+    },
+    {
       "name": "cmbagent",
       "category": "Computation & experiments",
       "arxiv": "2412.00431",
@@ -618,6 +679,17 @@
       "repo": null,
       "description": "Coordinate dependent commissioning tasks on a particle accelerator. The paper follows the system through a real ten-cavity phase scan, including how it resumed after an operator intervened.",
       "published": "2026-12-01"
+    },
+    {
+      "name": "CoRAgent",
+      "category": "Computation & experiments",
+      "arxiv": "2612.01886",
+      "repo": "iawnix/coragent",
+      "description": "Investigate a reaction mechanism by proposing stationary points, running quantum-chemistry calculations and checking frequencies, reaction paths and electronic states. A persistent research record connects each revised hypothesis to the calculation that motivated it.",
+      "published": "2026-12-01",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7242286241",
+      "citations_checked": "2026-12-03"
     },
     {
       "name": "CorsikaAgent",
@@ -1255,6 +1327,17 @@
       "citations_checked": "2026-12-03"
     },
     {
+      "name": "Lens-Orchestra",
+      "category": "Computation & experiments",
+      "arxiv": "2611.33363",
+      "repo": "caoxiaoyue/lens-orchestra",
+      "description": "Fit survey-scale strong gravitational lenses with explicit mass models and pixelized source reconstructions. Multimodal agents handle initialization, diagnostics and failed runs, while the released catalog lets users inspect the accepted Euclid Q1 fits.",
+      "published": "2026-11-24",
+      "citations": 1,
+      "openalex": "https://openalex.org/W7240082772",
+      "citations_checked": "2026-12-03"
+    },
+    {
       "name": "Lightfall",
       "category": "Computation & experiments",
       "arxiv": "2606.06711",
@@ -1455,6 +1538,17 @@
       "citations_checked": "2026-12-03"
     },
     {
+      "name": "MDGYM",
+      "category": "Benchmarks",
+      "arxiv": "2605.08941",
+      "repo": "M3RG-IITD/MDGYM",
+      "description": "Test whether an agent can turn a molecular-dynamics request into a stable LAMMPS or GROMACS run and a correct numerical result. The tasks expose failures that compile and execute but violate the intended physics.",
+      "published": "2026-05-09",
+      "citations": 9,
+      "openalex": "https://openalex.org/W7160909247",
+      "citations_checked": "2026-12-03"
+    },
+    {
       "name": "MechAgents",
       "category": "Computation & experiments",
       "arxiv": "2311.08166",
@@ -1474,6 +1568,17 @@
       "journal_doi": "10.1103/PhysRevLett.116.090405",
       "openalex": "https://openalex.org/W2244690429",
       "citations": 295,
+      "citations_checked": "2026-12-03"
+    },
+    {
+      "name": "Metalens dispersion agent",
+      "category": "Computation & experiments",
+      "arxiv": "2611.40198",
+      "repo": null,
+      "description": "Design titanium-dioxide meta-atoms from the simulated responses of earlier proposals. Equal-budget comparisons test whether the resulting library expands the group-delay span available to an achromatic metalens.",
+      "published": "2026-11-30",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7241958748",
       "citations_checked": "2026-12-03"
     },
     {
@@ -1785,6 +1890,17 @@
       "published": "2026-12-01"
     },
     {
+      "name": "PerovAgent",
+      "category": "Research agents",
+      "arxiv": "2611.33913",
+      "repo": "Hu-group-at-GT/PerovAgent",
+      "description": "Search ligand chemistry for halide-perovskite nanocrystals while turning recurring patterns into hypotheses that can be tested statistically. The workflow audits confounds and checks a surviving design rule with density-functional theory.",
+      "published": "2026-11-25",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7240047333",
+      "citations_checked": "2026-12-03"
+    },
+    {
       "name": "PhIDO",
       "category": "Computation & experiments",
       "arxiv": "2508.14123",
@@ -1969,6 +2085,17 @@
       "citations_checked": "2026-12-03",
       "stars": 6,
       "stars_checked": "2026-12-03"
+    },
+    {
+      "name": "ProbeAudit",
+      "category": "Benchmarks",
+      "arxiv": "2610.01819",
+      "repo": "XinqiuLi/ProbeAudit",
+      "description": "Audit whether a research agent had enough evidence to choose its next experiment, separately from whether its final conclusion happened to be right. Matched-seed confidence bounds label proposed probes as supported, contradicted or unresolved and account for the cost of resolving uncertainty.",
+      "published": "2026-10-01",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7216273747",
+      "citations_checked": "2026-12-03"
     },
     {
       "name": "PTagent",
@@ -2472,6 +2599,17 @@
       "stars_checked": "2026-12-03"
     },
     {
+      "name": "SIREN",
+      "category": "Computation & experiments",
+      "arxiv": "2611.36367",
+      "repo": null,
+      "description": "Infer adsorbate identities, binding sites and arrangements from a vibrational spectrum. The agent proposes structures, calculates their vibrational fingerprints with a force field and uses the residual spectrum to revise the next candidate.",
+      "published": "2026-11-26",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7241656097",
+      "citations_checked": "2026-12-03"
+    },
+    {
       "name": "SMEFT-Pheno-Agent",
       "category": "Computation & experiments",
       "arxiv": "2607.22331",
@@ -2509,6 +2647,17 @@
       "citations_checked": "2026-12-03",
       "stars": 8,
       "stars_checked": "2026-12-03"
+    },
+    {
+      "name": "Spintronics context provisioning",
+      "category": "Computation & experiments",
+      "arxiv": "2611.36656",
+      "repo": null,
+      "description": "Give experimental spintronics agents access to papers, laboratory documentation and routine instruments through separate tool interfaces. The study measures retrieval on a 10,000-document physics corpus and demonstrates instrument control on Kerr microscopy.",
+      "published": "2026-11-26",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7241591164",
+      "citations_checked": "2026-12-03"
     },
     {
       "name": "Stargazer",
