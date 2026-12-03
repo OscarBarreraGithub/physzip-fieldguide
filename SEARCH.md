@@ -37,3 +37,5 @@ Physics & Prompts provides an [article feed](https://physicsandprompts.com/rss/)
 ## Inclusion
 
 Include a reusable physics research workflow, tool, benchmark, or practitioner note with a verifiable primary source. Link a public repository only when it belongs to the work. Summaries describe what was actually demonstrated. Where an author withdraws a paper, review the withdrawal and revise or remove the listing. Citation counts refer to matched OpenAlex records and can lag publication. Unavailable metrics are left blank.
+
+A further pass over 370 candidate titles in the 1,922-record recurring search identified 56 more tools. See the [screening notes](research/additional-screening.md).
