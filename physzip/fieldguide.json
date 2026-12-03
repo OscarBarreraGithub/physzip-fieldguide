@@ -128,6 +128,29 @@
       "citations_checked": "2026-12-03"
     },
     {
+      "name": "AgentLaTeX",
+      "category": "Community tools",
+      "arxiv": null,
+      "repo": "OscarBarreraGithub/agentslatex",
+      "description": "Write a LaTeX paper with your agent and collaborators. Edit the source beside its PDF and connect the project to a GitHub repository.",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://agentlatex.com/"
+        },
+        {
+          "label": "PhysZip page",
+          "url": "https://phys.zip/agentlatex"
+        },
+        {
+          "label": "Oscar’s profile",
+          "url": "https://phys.zip/u/oscar"
+        }
+      ],
+      "stars": 0,
+      "stars_checked": "2026-12-03"
+    },
+    {
       "name": "AI CFD Scientist",
       "category": "Computation & experiments",
       "arxiv": "2605.06607",
@@ -772,6 +795,29 @@
       "description": "Turn a particle-physics parameter scan into an inspectable configuration file. The generated file records the sampler, external programs and constraints so another person can rerun the scan.",
       "published": "2026-06-30",
       "stars": 14,
+      "stars_checked": "2026-12-03"
+    },
+    {
+      "name": "Eigenquestions",
+      "category": "Literature & retrieval",
+      "arxiv": null,
+      "repo": "OscarBarreraGithub/Eigenquestions",
+      "description": "Start with a physics question, follow connections through the atlas, and open the papers behind each step. You can share the path with your agent.",
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://eigenquestions.com/"
+        },
+        {
+          "label": "PhysZip page",
+          "url": "https://phys.zip/eigenquestions"
+        },
+        {
+          "label": "Oscar’s profile",
+          "url": "https://phys.zip/u/oscar"
+        }
+      ],
+      "stars": 0,
       "stars_checked": "2026-12-03"
     },
     {
