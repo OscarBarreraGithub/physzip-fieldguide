@@ -1,7 +1,8 @@
 {
   "reviewed": "2026-12-04",
   "sources_checked": {
-    "arXiv": "2026-12-03"
+    "arXiv": "2026-12-04",
+    "Physics & Prompts articles": "2026-12-04"
   },
   "entries": [
     {
@@ -13,9 +14,9 @@
       "published": "2025-07-07",
       "openalex": "https://openalex.org/W4416059733",
       "citations": 22,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 30,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "ABench-Physics: Benchmarking Physical Reasoning in LLMs via High-Difficulty and Dynamic Physics Problems"
     },
     {
@@ -27,9 +28,9 @@
       "published": "2026-10-19",
       "citations": 0,
       "openalex": "https://openalex.org/W7223030057",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Autonomous adaptive spectral analysis with an LLM agent for self-driving laboratories"
     },
     {
@@ -41,9 +42,9 @@
       "published": "2026-11-27",
       "citations": 0,
       "openalex": "https://openalex.org/W7242013904",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "ADROIT: Agentic Dark matter Reinterpretation and Operator Inference Toolkit"
     },
     {
@@ -55,9 +56,9 @@
       "published": "2026-06-17",
       "citations": 2,
       "openalex": "https://openalex.org/W7165147499",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 7,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "AdsMind: A Physics-Grounded Multi-Agent System for Self-Correcting Discovery of Adsorption Configurations on Heterogeneous Catalyst Surfaces"
     },
     {
@@ -69,7 +70,7 @@
       "published": "2026-08-25",
       "openalex": "https://openalex.org/W7204554000",
       "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Agentic AI for operating scientific instruments for nanoscale characterization"
     },
     {
@@ -87,8 +88,22 @@
       "published": "2026-04-14",
       "citations": 8,
       "openalex": "https://openalex.org/W7154601914",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Agentic MR sequence development: leveraging LLMs with MR skills for automatic physics-informed sequence development"
+    },
+    {
+      "name": "Agentic elastic strain engineering",
+      "title": "Agentic Deep Elastic Strain Engineering of Semiconductor Electronic Properties",
+      "category": "Research agents",
+      "arxiv": "2611.35316",
+      "repo": "shizhe1/agentic-ese",
+      "description": "Translate target electronic properties into a constrained strain search for silicon or diamond, then verify candidates with hybrid-functional band edges and elastic stability. Scripted and agentic versions show how much reliability comes from deterministic search and an independent verifier.",
+      "published": "2026-11-25",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7241652989",
+      "citations_checked": "2026-12-04",
+      "stars": 1,
+      "stars_checked": "2026-12-04"
     },
     {
       "name": "Agentic photonic-chip design",
@@ -99,9 +114,9 @@
       "published": "2026-05-30",
       "citations": 6,
       "openalex": "https://openalex.org/W7163164257",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 63,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Autonomous agentic design for photonics"
     },
     {
@@ -111,7 +126,7 @@
       "arxiv": "2610.31326",
       "description": "An evolutionary program search in which persistent agents design and run experiments.",
       "published": "2026-10-22",
-      "citations": 0,
+      "citations": 1,
       "openalex": "https://openalex.org/W7223272884",
       "citations_checked": "2026-12-04"
     },
@@ -123,8 +138,11 @@
       "description": "Search for inflationary potentials that satisfy cosmic microwave background constraints while producing primordial black holes. Each proposed model faces the same numerical checks on the background evolution and perturbation spectrum.",
       "published": "2026-12-02",
       "stars": 3,
-      "stars_checked": "2026-12-03",
-      "title": "Agentic program search for primordial black hole models in single-field inflation"
+      "stars_checked": "2026-12-04",
+      "title": "Agentic program search for primordial black hole models in single-field inflation",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7242521907",
+      "citations_checked": "2026-12-04"
     },
     {
       "name": "AgenticMM",
@@ -135,9 +153,9 @@
       "published": "2026-11-22",
       "openalex": "https://openalex.org/W7239380720",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 3,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "AgenticMM: A Material-Centered Multi-Agent Architecture for Scalable First-Principles Materials Modeling"
     },
     {
@@ -149,9 +167,9 @@
       "published": "2026-10-26",
       "openalex": "https://openalex.org/W7225094368",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Agentic Systems for Calibrating Cosmological Simulations"
     },
     {
@@ -169,7 +187,7 @@
       "published": "2026-10-30",
       "openalex": "https://openalex.org/W7225195483",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "The Agentic AI Kerr Lab: LLM Agents for Kerr Microscopy Experiments with Magnetic Skyrmions"
     },
     {
@@ -181,9 +199,9 @@
       "published": "2026-11-25",
       "citations": 0,
       "openalex": "https://openalex.org/W7240064712",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 2,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "AI Buckingham: Agentic Discovery of Dimensionless Scaling Laws Across Physical Regimes"
     },
     {
@@ -195,9 +213,9 @@
       "published": "2026-05-07",
       "openalex": "https://openalex.org/W7160647547",
       "citations": 10,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 67,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "AI CFD Scientist: Toward Open-Ended Computational Fluid Dynamics Discovery with Physics-Aware AI Agents"
     },
     {
@@ -208,7 +226,7 @@
       "description": "Explore several analysis strategies for a cosmology dataset. Its agents write code, evaluate the results and use them to decide which experiments to run next.",
       "published": "2025-04-04",
       "stars": 27,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "The AI Cosmologist I: An Agentic System for Automated Data Analysis"
     },
     {
@@ -220,9 +238,9 @@
       "published": "2025-11-13",
       "openalex": "https://openalex.org/W4416441380",
       "citations": 19,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 19,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Towards autonomous quantum physics research using LLM agents with access to intelligent tools"
     },
     {
@@ -233,7 +251,7 @@
       "description": "Run atomic-force microscopy tasks with a language-model laboratory assistant. The paper evaluates what it takes to go from calibration and feature detection to counting graphene layers.",
       "published": "2024-12-18",
       "stars": 17,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Autonomous Microscopy Experiments through Large Language Model Agents"
     },
     {
@@ -245,7 +263,7 @@
       "published": "2026-08-16",
       "citations": 2,
       "openalex": "https://openalex.org/W7203703153",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "ALKEMIE Agent: an autonomous platform for computational materials design"
     },
     {
@@ -257,10 +275,30 @@
       "published": "2026-09-21",
       "openalex": "https://openalex.org/W7214008182",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "APEXA: Execution-Integrity Enforcement for Multi-Agent LLM Automation of Synchrotron Data Reduction"
+    },
+    {
+      "name": "APRO",
+      "title": "Measuring Agentic Physical Reasoning",
+      "category": "Benchmarks",
+      "arxiv": "2612.03204",
+      "repo": "Kyunnilee/apro",
+      "description": "Test whether a vision-language agent can infer physical properties, predict from prior interactions and choose actions that reveal missing evidence. The simulator-grounded suite has 480 items across 11 tasks.",
+      "links": [
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/Kyunnilee/APRO"
+        }
+      ],
+      "published": "2026-12-02",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7242346077",
+      "citations_checked": "2026-12-04",
+      "stars": 0,
+      "stars_checked": "2026-12-04"
     },
     {
       "name": "Aqueous transition-state agents",
@@ -271,7 +309,7 @@
       "published": "2026-11-27",
       "citations": 0,
       "openalex": "https://openalex.org/W7241990941",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Agentic Construction of Aqueous Transition States"
     },
     {
@@ -283,7 +321,7 @@
       "published": "2026-08-24",
       "openalex": "https://openalex.org/W7204253147",
       "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Agentic Active Learning Meets Visual Embeddings: Finding Anomalies among 370 000 Variable Stars from ASAS-SN"
     },
     {
@@ -294,7 +332,7 @@
       "description": "Investigate patterns in astronomical observations with dimensional checks, Bayesian model comparison and cross-matching across wavelengths. The paper follows the workflow through Herschel, Chandra, SDSS and Gaia examples.",
       "published": "2026-10-26",
       "stars": 1,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "ASTRA: An Autonomous Framework for Physics-Validated Analysis and Hypothesis Generation in Astrophysics"
     },
     {
@@ -306,7 +344,7 @@
       "published": "2026-10-21",
       "openalex": "https://openalex.org/W7223311067",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Astro2Method: Benchmarking LLMs on Machine Learning Method Selection in Astronomy"
     },
     {
@@ -324,7 +362,7 @@
       "published": "2026-09-23",
       "openalex": "https://openalex.org/W7214284814",
       "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "AstroGenesis: A Domain-Specific Multi-Agent AI for Astrophysical Research"
     },
     {
@@ -360,7 +398,7 @@
       "published": "2026-05-24",
       "openalex": "https://openalex.org/W7162469413",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "AstroRAG -- A Pagerank-Based Retrieval-Augmented Generation Pipeline for Question Answering in Astronomy"
     },
     {
@@ -373,7 +411,7 @@
       "journal_doi": "10.33232/001c.160220",
       "openalex": "https://openalex.org/W4417123811",
       "citations": 3,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Teaching Astronomy with Large Language Models"
     },
     {
@@ -384,7 +422,7 @@
       "description": "Start with astronomical data and an analysis request, then grade the plot an agent produces. The evaluation considers whether the figure conveys the intended scientific result.",
       "published": "2025-05-26",
       "stars": 14,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "AstroVisBench: A Code Benchmark for Scientific Computing and Visualization in Astronomy"
     },
     {
@@ -396,9 +434,9 @@
       "published": "2024-07-13",
       "openalex": "https://openalex.org/W4400703072",
       "citations": 78,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 106,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "AtomAgents: Alloy design and discovery through physics-aware multi-modal multi-agent artificial intelligence"
     },
     {
@@ -410,9 +448,9 @@
       "published": "2026-11-03",
       "openalex": "https://openalex.org/W7225269517",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 1,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "A semi-autonomous multi-agent pipeline for high-energy astrophysics research with enforced provenance and verifiable self-extension"
     },
     {
@@ -423,8 +461,8 @@
       "description": "Evaluate an agent that designs neural solvers for partial differential equations. Its 25 datasets let you compare proposed architectures across different physical regimes.",
       "published": "2026-09-26",
       "openalex": "https://openalex.org/W7214742941",
-      "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations": 1,
+      "citations_checked": "2026-12-04",
       "title": "AutoPDEBench: Benchmarking LLM Auto-Research for Neural PDE Solver Design"
     },
     {
@@ -436,7 +474,7 @@
       "published": "2026-04-27",
       "citations": 2,
       "openalex": "https://openalex.org/W7156940353",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "AutoQResearch: LLM-Guided Closed-Loop Policy Search for Adaptive Variational Quantum Optimization"
     },
     {
@@ -446,8 +484,8 @@
       "repo": "AutoSurveys/AutoSurvey",
       "description": "Build an initial survey from a topic. The pipeline retrieves papers, drafts an outline, assigns subsections and integrates the results into a single review.",
       "published": "2024-06-10",
-      "stars": 481,
-      "stars_checked": "2026-12-03",
+      "stars": 480,
+      "stars_checked": "2026-12-04",
       "title": "AutoSurvey: Large Language Models Can Automatically Write Surveys"
     },
     {
@@ -458,7 +496,7 @@
       "description": "Produce a long-form survey with parallel section drafting and repeated retrieval of recent work. Separate evaluators score the resulting draft for coverage, organization and relevance.",
       "published": "2025-10-29",
       "stars": 12,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "AutoSurvey2: Empowering Researchers with Next Level Automated Literature Surveys"
     },
     {
@@ -468,12 +506,23 @@
       "repo": "Jinyu95/Brilliance",
       "description": "Explore alternatives for a storage-ring lattice with an agent that can run particle-tracking tests. Its worked investigation shows which optics passed the tests and where momentum acceptance still fell short.",
       "published": "2026-10-11",
-      "citations": 0,
+      "citations": 1,
       "openalex": "https://openalex.org/W7221801703",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 2,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Brilliance: toward autonomous computational research in particle accelerator physics"
+    },
+    {
+      "name": "CADAgentBench",
+      "title": "CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows",
+      "category": "Benchmarks",
+      "arxiv": "2612.06015",
+      "repo": "cadagentbench/cadagentbench.github.io",
+      "description": "Evaluate an agent from reading mechanical drawings through CAD reconstruction and structural design optimization. An isolated verifier checks true-scale geometry and load cases the agent did not see in its in-loop solver.",
+      "published": "2026-12-03",
+      "stars": 0,
+      "stars_checked": "2026-12-04"
     },
     {
       "name": "CAFES",
@@ -484,9 +533,9 @@
       "published": "2026-10-01",
       "openalex": "https://openalex.org/W7216153535",
       "citations": 4,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 2,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Automated Many-Body Simulations of Strongly Correlated Systems Using a Correlation-Aware Agentic Framework"
     },
     {
@@ -498,7 +547,7 @@
       "published": "2026-11-23",
       "citations": 0,
       "openalex": "https://openalex.org/W7239433323",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Autonomous Multireference Quantum Chemistry with Artificial Intelligence Agents"
     },
     {
@@ -510,9 +559,9 @@
       "published": "2026-10-08",
       "citations": 1,
       "openalex": "https://openalex.org/W7221786622",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 2,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "CFD Forge: A Physics-Constrained Agentic Framework for Autonomous CFD"
     },
     {
@@ -525,9 +574,9 @@
       "journal_doi": "10.1002/aidi.202500174",
       "openalex": "https://openalex.org/W4414756875",
       "citations": 46,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 75,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "ChatCFD: An LLM-Driven Agent for End-to-End CFD Automation with Structured Knowledge and Reasoning"
     },
     {
@@ -539,7 +588,7 @@
       "published": "2026-10-24",
       "openalex": "https://openalex.org/W7224785310",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "chATLAS: A Retrieval-Augmented Conversational Assistant for the ATLAS Experiment"
     },
     {
@@ -551,7 +600,7 @@
       "published": "2025-10-01",
       "citations": 3,
       "openalex": "https://openalex.org/W4414815269",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Domain-Specific Agents for Cherenkov Telescope Array Control Software and Gamma-Ray Data Analysis"
     },
     {
@@ -563,7 +612,7 @@
       "published": "2026-11-30",
       "citations": 0,
       "openalex": "https://openalex.org/W7241961426",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Language-model agents map and edit the weights of climate emulators"
     },
     {
@@ -575,9 +624,9 @@
       "published": "2024-11-30",
       "openalex": "https://openalex.org/W4405033160",
       "citations": 28,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 83,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Multi-Agent System for Cosmological Parameter Analysis"
     },
     {
@@ -589,7 +638,7 @@
       "published": "2026-05-14",
       "openalex": "https://openalex.org/W7161229999",
       "citations": 4,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Beyond AI as Assistants: Toward Autonomous Discovery in Cosmology"
     },
     {
@@ -601,7 +650,7 @@
       "published": "2026-10-16",
       "openalex": "https://openalex.org/W7223058015",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "CME-SpectrumBench: Can LLMs Analyze Condensed Matter Spectral Data?"
     },
     {
@@ -613,9 +662,9 @@
       "published": "2025-08-25",
       "openalex": "https://openalex.org/W4415986783",
       "citations": 20,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 29,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "CMPhysBench: A Benchmark for Evaluating Large Language Models in Condensed Matter Physics"
     },
     {
@@ -633,7 +682,7 @@
       "published": "2025-10-06",
       "openalex": "https://openalex.org/W4414974057",
       "citations": 12,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "CMT-Benchmark: A Benchmark for Condensed Matter Theory Built by Expert Researchers"
     },
     {
@@ -644,10 +693,10 @@
       "description": "Hand an agent a published LHC analysis and compare its predicted event yields with the paper. The containerized tasks score both the agreement of the histograms and the cost of obtaining them.",
       "published": "2026-05-13",
       "openalex": "https://openalex.org/W7161237792",
-      "citations": 26,
-      "citations_checked": "2026-12-03",
+      "citations": 27,
+      "citations_checked": "2026-12-04",
       "stars": 11,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Collider-Bench: Benchmarking AI Agents with Particle Physics Analysis Reproduction"
     },
     {
@@ -658,10 +707,10 @@
       "description": "Take a model Lagrangian through collider simulation, analysis and exclusion-limit calculation. A separate execution backend runs the physics packages so the prompt can describe the calculation in physics notation.",
       "published": "2026-03-15",
       "openalex": "https://openalex.org/W7138365255",
-      "citations": 29,
-      "citations_checked": "2026-12-03",
+      "citations": 30,
+      "citations_checked": "2026-12-04",
       "stars": 66,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "An End-to-end Architecture for Collider Physics and Beyond"
     },
     {
@@ -673,7 +722,7 @@
       "published": "2026-11-08",
       "openalex": "https://openalex.org/W7225733447",
       "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "A Physical Testbed for Self-Driving Laboratories: Comparing Bayesian and Agentic Optimization in a Minimal Closed-Loop Color Formulation Task"
     },
     {
@@ -686,7 +735,7 @@
       "journal_doi": "10.1039/D6DD00285D",
       "citations": 1,
       "openalex": "https://openalex.org/W7161571342",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "ColPackAgent: Agent-Skill-Guided Hard-Particle Monte Carlo Workflows for Colloidal Packing"
     },
     {
@@ -696,7 +745,10 @@
       "repo": null,
       "description": "Coordinate dependent commissioning tasks on a particle accelerator. The paper follows the system through a real ten-cavity phase scan, including how it resumed after an operator intervened.",
       "published": "2026-12-01",
-      "title": "COMPASS: Physics-aware adaptive autonomy for particle accelerator commissioning"
+      "title": "COMPASS: Physics-aware adaptive autonomy for particle accelerator commissioning",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7242079609",
+      "citations_checked": "2026-12-04"
     },
     {
       "name": "CoRAgent",
@@ -707,9 +759,9 @@
       "published": "2026-12-01",
       "citations": 0,
       "openalex": "https://openalex.org/W7242286241",
-      "citations_checked": "2026-12-03",
-      "stars": 2,
-      "stars_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
+      "stars": 3,
+      "stars_checked": "2026-12-04",
       "title": "CoRAgent: Evidence-Driven Transition-State Search and Mechanistic Inference"
     },
     {
@@ -721,7 +773,7 @@
       "published": "2026-10-12",
       "citations": 0,
       "openalex": "https://openalex.org/W7221832812",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "From Earth to Mars and Beyond: AI-Driven Cosmic-Ray Validation and Prediction with CorsikaAgent"
     },
     {
@@ -732,10 +784,10 @@
       "description": "Propose a dark-energy or modified-gravity Lagrangian and see how it fares against supernova and baryon acoustic oscillation data. The framework derives the equations and ranks the fits with a penalty for extra parameters.",
       "published": "2026-10-12",
       "openalex": "https://openalex.org/W7221792849",
-      "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations": 1,
+      "citations_checked": "2026-12-04",
       "stars": 3,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "CosmoAgent: AI Agent for Theoretical Cosmology"
     },
     {
@@ -746,7 +798,7 @@
       "description": "Coordinate crystal-plasticity simulations of polycrystalline metals. The agent prepares the modeling workflow and connects constitutive-parameter calibration to experimental data.",
       "published": "2026-09-25",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "CP-Agent: A Harness-Engineered Agent for Crystal Plasticity Simulation Workflows"
     },
     {
@@ -758,9 +810,9 @@
       "published": "2025-09-30",
       "openalex": "https://openalex.org/W4415339886",
       "citations": 44,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 100,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Probing the Critical Point (CritPt) of AI Reasoning: a Frontier Physics Research Benchmark"
     },
     {
@@ -772,7 +824,7 @@
       "published": "2026-05-28",
       "openalex": "https://openalex.org/W7162763746",
       "citations": 8,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "DeepSurvey: Agent-Oriented Automated Survey Generation with Analytical Depth and Citation Reliability"
     },
     {
@@ -785,9 +837,9 @@
       "journal_doi": "10.1103/kk55-gc95",
       "openalex": "https://openalex.org/W4415910832",
       "citations": 54,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 624,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "The Denario project: Deep knowledge AI agents for scientific discovery"
     },
     {
@@ -798,8 +850,8 @@
       "description": "Translate a particle diagram into a compact specification that a physicist can inspect. A symbolic backend then calculates amplitudes or decay rates with explicit conventions.",
       "published": "2026-03-27",
       "openalex": "https://openalex.org/W7147955279",
-      "citations": 16,
-      "citations_checked": "2026-12-03",
+      "citations": 17,
+      "citations_checked": "2026-12-04",
       "title": "Agentic Diagrammatica: Towards Autonomous Symbolic Computation in High Energy Physics"
     },
     {
@@ -810,10 +862,10 @@
       "description": "Infer an unfamiliar law of motion by designing experiments in simulated worlds. Agents submit both a physical explanation and code that must predict new trajectories.",
       "published": "2026-05-25",
       "openalex": "https://openalex.org/W7162409218",
-      "citations": 22,
-      "citations_checked": "2026-12-03",
+      "citations": 23,
+      "citations_checked": "2026-12-04",
       "stars": 33,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "DiscoverPhysics: Benchmarking LLMs for Out-of-the-Box Scientific Thinking"
     },
     {
@@ -824,10 +876,10 @@
       "description": "Ask a data-analysis agent to recover a scientific finding from a dataset. Its tasks test whether a proposed hypothesis captures the relationship supported by the data.",
       "published": "2024-07-01",
       "openalex": "https://openalex.org/W4400373784",
-      "citations": 263,
-      "citations_checked": "2026-12-03",
+      "citations": 265,
+      "citations_checked": "2026-12-04",
       "stars": 167,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "DiscoveryBench: Towards Data-Driven Discovery with Large Language Models"
     },
     {
@@ -838,7 +890,7 @@
       "description": "Give an agent a simulated laboratory where it can form hypotheses, operate instruments and conduct experiments. The physics scenarios let you examine a full investigation one action at a time.",
       "published": "2024-06-10",
       "stars": 231,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "DISCOVERYWORLD: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents"
     },
     {
@@ -850,9 +902,9 @@
       "published": "2026-08-20",
       "openalex": "https://openalex.org/W7204129694",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "An LLM agent for end-to-end computational materials discovery"
     },
     {
@@ -863,9 +915,9 @@
       "description": "Translate a particle-physics analysis request into a workflow for the BESIII software environment. The authors used DrSai to remeasure ten J/ψ decay branching fractions as a check against established measurements.",
       "published": "2026-04-24",
       "journal_doi": "10.1016/j.scib.2026.10.072",
-      "citations": 11,
+      "citations": 12,
       "openalex": "https://openalex.org/W7155879246",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "DrSai: an agentic AI system toward autonomous physics analysis workflows at BESIII"
     },
     {
@@ -877,9 +929,9 @@
       "published": "2026-07-26",
       "citations": 2,
       "openalex": "https://openalex.org/W7171561934",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 2,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "DualityCert: Verifier-Gated Language-Model Repair of Broken Duality Claims in Quantum Field Theory"
     },
     {
@@ -891,7 +943,7 @@
       "published": "2025-12-30",
       "openalex": "https://openalex.org/W7123257545",
       "citations": 5,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Large Language Model Integration for Knowledge Retrieval and Interaction for the DUNE Experiment"
     },
     {
@@ -902,7 +954,7 @@
       "description": "Turn a particle-physics parameter scan into an inspectable configuration file. The generated file records the sampler, external programs and constraints so another person can rerun the scan.",
       "published": "2026-06-30",
       "stars": 14,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "EasyScan_HEP 2: LLM-Agent Parameter-Scan Workflows in High Energy Physics"
     },
     {
@@ -912,9 +964,9 @@
       "description": "Coordinate atomistic simulations that use machine-learned interatomic potentials. Typed execution graphs record standard runs, while a separate coding mode handles less routine calculations.",
       "repo": null,
       "published": "2026-09-13",
-      "citations": 7,
+      "citations": 8,
       "openalex": "https://openalex.org/W7213325938",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "El Agente Potente: High-Throughput Agentic Atomistic Simulations"
     },
     {
@@ -926,9 +978,9 @@
       "published": "2026-05-28",
       "openalex": "https://openalex.org/W7163021904",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 4,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "The EPS Research Astro-RAG Platform: A Unified Open-Science Infrastructure for Cross-Epoch Astrophysical Kinematic Analysis, LLM-Assisted Research Workflows, and Educational Outreach"
     },
     {
@@ -940,7 +992,7 @@
       "published": "2024-07-26",
       "openalex": "https://openalex.org/W4401201135",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "ESAC (EQ-SANS Assisting Chatbot): Application of Large Language Models and Retrieval-Augmented Generation for Enhanced User Experience at EQ-SANS"
     },
     {
@@ -960,7 +1012,7 @@
       "description": "Find a feature in a microscopy image by describing what to look for. At the Advanced Photon Source, the authors also used the system to focus a zone plate and guide data acquisition.",
       "published": "2026-02-17",
       "stars": 4,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "EAA: Automating materials characterization with vision language model agents"
     },
     {
@@ -972,7 +1024,7 @@
       "published": "2026-11-04",
       "citations": 1,
       "openalex": "https://openalex.org/W7225322733",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "FA-Agent: An extensible multimodal agent framework for first-arrival picking in mountainous seismic data"
     },
     {
@@ -983,7 +1035,7 @@
       "description": "Test code-generating assistants on finite-element modeling in computational mechanics. The tasks check whether their code represents the geometry, loading and constraints of the physical problem.",
       "published": "2025-12-23",
       "stars": 10,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "FEM-Bench: A Structured Scientific Reasoning Benchmark for Evaluating Code-Generating LLMs"
     },
     {
@@ -995,8 +1047,26 @@
       "published": "2026-04-04",
       "openalex": "https://openalex.org/W7151504492",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "FeynmanBench: Benchmarking Multimodal LLMs on Diagrammatic Physics Reasoning"
+    },
+    {
+      "name": "Flowracle",
+      "title": "Probabilistic Seasonal Streamflow Forecasting Across California's Snow-Fed Basins through Agentic Discovery",
+      "category": "Research agents",
+      "arxiv": "2605.16178",
+      "repo": null,
+      "description": "Use expert-guided agentic code search to build probabilistic seasonal streamflow forecasts from physically motivated features. The resulting ensemble was tested against operational California forecasts across 23 snow-fed basins.",
+      "links": [
+        {
+          "label": "Code folder",
+          "url": "https://github.com/google-research/google-research/tree/master/flowracle"
+        }
+      ],
+      "published": "2026-05-15",
+      "citations": 2,
+      "openalex": "https://openalex.org/W7161549822",
+      "citations_checked": "2026-12-04"
     },
     {
       "name": "Foam-Agent",
@@ -1008,9 +1078,9 @@
       "journal_doi": "10.1016/j.cma.2026.119271",
       "openalex": "https://openalex.org/W7201998646",
       "citations": 63,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 385,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Foam-Agent: A Large Language Model-Based Multi-Agent Framework for Automating Computational Fluid Dynamics Workflows"
     },
     {
@@ -1028,7 +1098,7 @@
       "published": "2026-11-04",
       "openalex": "https://openalex.org/W7225298314",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "FrontierPhysics: Evaluating Agents for End-to-End Physics Research"
     },
     {
@@ -1041,7 +1111,7 @@
       "journal_doi": "10.3847/1538-4365/ae2e9c",
       "openalex": "https://openalex.org/W7131779771",
       "citations": 6,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Large Language Model-driven Analysis of General Coordinates Network (GCN) Circulars"
     },
     {
@@ -1053,7 +1123,7 @@
       "published": "2026-10-22",
       "citations": 1,
       "openalex": "https://openalex.org/W7223400071",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "GeoAgent: Contract-Constrained LLM Agents for Seismic Data Processing"
     },
     {
@@ -1064,10 +1134,10 @@
       "description": "Use the physics subset of this expert-written graduate-level question bank to compare models on specialist knowledge. The answer choices make it straightforward to score the same questions across systems.",
       "published": "2023-11-20",
       "openalex": "https://openalex.org/W4388926373",
-      "citations": 3941,
-      "citations_checked": "2026-12-03",
-      "stars": 552,
-      "stars_checked": "2026-12-03",
+      "citations": 3972,
+      "citations_checked": "2026-12-04",
+      "stars": 551,
+      "stars_checked": "2026-12-04",
       "title": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark"
     },
     {
@@ -1084,8 +1154,8 @@
       ],
       "published": "2026-01-31",
       "openalex": "https://openalex.org/W7130324431",
-      "citations": 18,
-      "citations_checked": "2026-12-03",
+      "citations": 20,
+      "citations_checked": "2026-12-04",
       "title": "GRACE: an Agentic AI for Particle Physics Experiment Design and Simulation"
     },
     {
@@ -1097,9 +1167,9 @@
       "published": "2025-01-30",
       "openalex": "https://openalex.org/W4407012456",
       "citations": 18,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 6,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Gravity-Bench-v1: A Benchmark on Gravitational Physics Discovery for Agents"
     },
     {
@@ -1112,9 +1182,9 @@
       "journal_doi": "10.1016/j.xinn.2026.101538",
       "openalex": "https://openalex.org/W7202203366",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 5,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "An agentic framework for gravitational-wave counterpart association in the multi-messenger era"
     },
     {
@@ -1126,9 +1196,9 @@
       "published": "2026-05-11",
       "openalex": "https://openalex.org/W7160981551",
       "citations": 8,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 5,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Discovery of Interpretable Surrogates via Agentic AI: Application to Gravitational Waves"
     },
     {
@@ -1140,9 +1210,9 @@
       "published": "2026-05-11",
       "openalex": "https://openalex.org/W7161036455",
       "citations": 8,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 3,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "gwBenchmarks: Stress-Testing LLM Agents on High-Precision Gravitational Wave Astronomy"
     },
     {
@@ -1154,7 +1224,7 @@
       "published": "2026-08-28",
       "openalex": "https://openalex.org/W7204972279",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "HALO: A Physics-Aware LLM Agent Framework for Nanophotonic Design"
     },
     {
@@ -1164,11 +1234,11 @@
       "repo": "AadarshSingh0/HEPLocalAgent",
       "description": "Describe a collider simulation to a locally running language model. Its proposed workflow is translated into checked input files that a physicist can inspect and approve before execution.",
       "published": "2026-08-28",
-      "citations": 1,
+      "citations": 2,
       "openalex": "https://openalex.org/W7204772870",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 1,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "HEPLocalAgent 1.0: Running Collider Simulations from Plain-Language Requests on Your Own Computer"
     },
     {
@@ -1180,7 +1250,7 @@
       "published": "2026-05-02",
       "citations": 10,
       "openalex": "https://openalex.org/W7160336006",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "HepScript: A Dual-Use DSL for Human-AI Collaborative Data Analysis Workflows in High-Energy Physics"
     },
     {
@@ -1191,10 +1261,10 @@
       "description": "Run the same particle-physics calculation under different agents, tools and settings. Saved trajectories and artifacts let you inspect how a result changed when you switched one component.",
       "published": "2026-10-13",
       "openalex": "https://openalex.org/W7221827294",
-      "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations": 2,
+      "citations_checked": "2026-12-04",
       "stars": 1,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "HEPTABench: A framework for portable and controlled agentic evaluations in high energy physics"
     },
     {
@@ -1205,7 +1275,7 @@
       "description": "Connect model generation, event simulation and analysis in one auditable high-energy physics workflow. Its worked example follows a beyond-the-Standard-Model signal through Monte Carlo validation.",
       "published": "2025-12-17",
       "stars": 24,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "HEPTAPOD: Orchestrating High Energy Physics Workflows Towards Autonomous Agency"
     },
     {
@@ -1217,9 +1287,9 @@
       "published": "2026-08-28",
       "openalex": "https://openalex.org/W7204748981",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "HEPToolBench 1.2: Testing How Reliably Language Models Can Drive Particle Physics Software"
     },
     {
@@ -1236,8 +1306,8 @@
       ],
       "published": "2026-10-29",
       "openalex": "https://openalex.org/W7224860020",
-      "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations": 2,
+      "citations_checked": "2026-12-04",
       "title": "HERA: Assessing an Autonomous Agent for Quantum Device Measurement"
     },
     {
@@ -1249,7 +1319,7 @@
       "published": "2026-10-01",
       "openalex": "https://openalex.org/W7216206817",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Towards Retrieval Augmented Generation in High-Energy and Astroparticle Physics"
     },
     {
@@ -1261,10 +1331,24 @@
       "published": "2025-09-09",
       "openalex": "https://openalex.org/W4415059914",
       "citations": 30,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 26,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "HiPhO: How Far Are (M)LLMs from Humans in the Latest High School Physics Olympiad Benchmark?"
+    },
+    {
+      "name": "Hydrotope discovery",
+      "title": "How AI Agents Discover Scientific Equations: From Hydrotope Rediscovery to New Water-Wave Amplitudes",
+      "category": "Research agents",
+      "arxiv": "2610.00435",
+      "repo": "ZihanZhou26/hydrotope_benchmark",
+      "description": "Test whether agents can rediscover a piecewise nonlinear water-wave formula and combine it across kinematic regions. Coordinated analytic and numerical agents also produced a six-point amplitude checked against exact calculations.",
+      "published": "2026-09-30",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7215892389",
+      "citations_checked": "2026-12-04",
+      "stars": 1,
+      "stars_checked": "2026-12-04"
     },
     {
       "name": "InferA",
@@ -1274,7 +1358,7 @@
       "description": "Ask a question about an ensemble of cosmology simulations without first loading the entire dataset into a chatbot. The agents clarify the query and coordinate retrieval and analysis across the ensemble.",
       "published": "2025-10-14",
       "stars": 5,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "InferA: A Smart Assistant for Cosmological Ensemble Data"
     },
     {
@@ -1295,7 +1379,7 @@
       "published": "2026-03-20",
       "citations": 47,
       "openalex": "https://openalex.org/W7140146079",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "AI Agents Can Already Autonomously Perform Experimental High Energy Physics"
     },
     {
@@ -1315,9 +1399,9 @@
       "repo": null,
       "published": "2024-12-10",
       "journal_doi": "10.1016/j.patter.2025.101372",
-      "citations": 77,
+      "citations": 79,
       "openalex": "https://openalex.org/W4414475428",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Agents for self-driving laboratories applied to quantum computing"
     },
     {
@@ -1329,9 +1413,9 @@
       "published": "2026-11-13",
       "citations": 0,
       "openalex": "https://openalex.org/W7233714870",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 16,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "KELP v1.0: an agent-ready Lagrangian particle tracker for unstructured meshes and HEALPix grids"
     },
     {
@@ -1352,7 +1436,7 @@
       "published": "2025-10-03",
       "citations": 27,
       "openalex": "https://openalex.org/W4414973798",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Lang-PINN: From Language to Physics-Informed Neural Networks via a Multi-Agent Framework"
     },
     {
@@ -1373,7 +1457,7 @@
       "published": "2026-10-02",
       "citations": 0,
       "openalex": "https://openalex.org/W7220474145",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "LATHE: LAnguage-driven Toolkit for Hypothesis-based crystal Editing"
     },
     {
@@ -1383,12 +1467,27 @@
       "repo": "caoxiaoyue/lens-orchestra",
       "description": "Fit survey-scale strong gravitational lenses with explicit mass models and pixelized source reconstructions. Multimodal agents handle initialization, diagnostics and failed runs, while the released catalog lets users inspect the accepted Euclid Q1 fits.",
       "published": "2026-11-24",
-      "citations": 1,
+      "citations": 2,
       "openalex": "https://openalex.org/W7240082772",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses"
+    },
+    {
+      "name": "LensAudit",
+      "title": "LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers",
+      "category": "Benchmarks",
+      "arxiv": "2612.04426",
+      "repo": null,
+      "description": "Audit a scientific solver on strong-lens inverse problems where a perfect image fit can leave the inferred mass profile or time delay undetermined. The scorer re-renders 400 simulated systems and reports calibration plus a confidently-wrong rate.",
+      "links": [
+        {
+          "label": "Archived benchmark",
+          "url": "https://doi.org/10.5281/zenodo.24734526"
+        }
+      ],
+      "published": "2026-12-02"
     },
     {
       "name": "Lightfall",
@@ -1397,11 +1496,11 @@
       "repo": "als-controls/lightfall",
       "description": "Use the same beamline interface to request a single reading, set up a scan or change a control panel. The authors describe testing the platform at the Advanced Light Source’s COSMIC scattering beamline.",
       "published": "2026-06-04",
-      "citations": 1,
+      "citations": 2,
       "openalex": "https://openalex.org/W7163866049",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 8,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Lightfall: An API-first, LLM-addressable control platform for synchrotron beamlines"
     },
     {
@@ -1427,8 +1526,8 @@
       ],
       "published": "2024-02-02",
       "openalex": "https://openalex.org/W4391591686",
-      "citations": 145,
-      "citations_checked": "2026-12-03",
+      "citations": 150,
+      "citations_checked": "2026-12-04",
       "title": "LitLLM: A Toolkit for Scientific Literature Review"
     },
     {
@@ -1440,9 +1539,9 @@
       "published": "2024-01-30",
       "openalex": "https://openalex.org/W4391421491",
       "citations": 84,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 100,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "LLaMP: Large Language Model Made Powerful for High-fidelity Materials Knowledge Retrieval and Distillation"
     },
     {
@@ -1454,7 +1553,7 @@
       "published": "2024-07-19",
       "openalex": "https://openalex.org/W4402855429",
       "citations": 15,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "LLAssist: Simple Tools for Automating Literature Review Using Large Language Models"
     },
     {
@@ -1465,10 +1564,10 @@
       "description": "Test whether an agent can recover a governing equation from data. Transformed and less familiar equations make it harder to succeed by simply recognizing a textbook formula.",
       "published": "2025-04-14",
       "openalex": "https://openalex.org/W4415160812",
-      "citations": 149,
-      "citations_checked": "2026-12-03",
+      "citations": 150,
+      "citations_checked": "2026-12-04",
       "stars": 134,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "LLM-SRBench: A New Benchmark for Scientific Equation Discovery with Large Language Models"
     },
     {
@@ -1485,8 +1584,8 @@
       ],
       "published": "2025-12-08",
       "openalex": "https://openalex.org/W7110872774",
-      "citations": 37,
-      "citations_checked": "2026-12-03",
+      "citations": 38,
+      "citations_checked": "2026-12-04",
       "title": "Automating High Energy Physics Data Analysis with LLM-Powered Agents"
     },
     {
@@ -1498,7 +1597,7 @@
       "published": "2024-06-19",
       "openalex": "https://openalex.org/W4399912458",
       "citations": 130,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "LLMatDesign: Autonomous Materials Discovery with Large Language Models"
     },
     {
@@ -1510,7 +1609,7 @@
       "published": "2026-11-23",
       "openalex": "https://openalex.org/W7239380878",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "MAASAI: A Tool-Augmented Multi-Agent System for Astronomical Data Analysis"
     },
     {
@@ -1522,7 +1621,7 @@
       "published": "2026-05-11",
       "openalex": "https://openalex.org/W7160891660",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "MaD Physics: Evaluating information seeking under constraints in physical environments"
     },
     {
@@ -1534,9 +1633,9 @@
       "published": "2026-10-14",
       "citations": 0,
       "openalex": "https://openalex.org/W7222760228",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 2,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "MASON: Materials Atomistic Structure builder Operated in Natural language"
     },
     {
@@ -1549,9 +1648,9 @@
       "journal_doi": "10.1016/j.xcrp.2025.103019",
       "openalex": "https://openalex.org/W4417057229",
       "citations": 50,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 23,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Accelerated Inorganic Materials Design with Generative AI Agents"
     },
     {
@@ -1563,9 +1662,9 @@
       "published": "2026-04-03",
       "openalex": "https://openalex.org/W7150951891",
       "citations": 14,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 14,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "MatClaw: An Autonomous Code-First LLM Agent for End-to-End Materials Exploration"
     },
     {
@@ -1577,7 +1676,7 @@
       "published": "2025-02-28",
       "citations": 27,
       "openalex": "https://openalex.org/W4414974729",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "MatLLMSearch: Crystal Structure Discovery with Evolution-Guided Large Language Models"
     },
     {
@@ -1589,10 +1688,21 @@
       "published": "2026-10-25",
       "citations": 0,
       "openalex": "https://openalex.org/W7223980097",
-      "citations_checked": "2026-12-03",
-      "stars": 43,
-      "stars_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
+      "stars": 44,
+      "stars_checked": "2026-12-04",
       "title": "MatOS: An Agent Operating System for Materials Research"
+    },
+    {
+      "name": "MatRecall and MatMemBench",
+      "title": "Verified experience improves materials prediction with large language models",
+      "category": "Benchmarks",
+      "arxiv": "2611.33195",
+      "repo": "ZHymLumine/MatRecall",
+      "description": "Evaluate whether a materials predictor can improve from revealed outcomes across 22 sequential tasks. MatRecall stores each verified prediction, evidence and error as an episode for later tasks without retraining.",
+      "published": "2026-11-16",
+      "stars": 1,
+      "stars_checked": "2026-12-04"
     },
     {
       "name": "MatScope",
@@ -1603,7 +1713,7 @@
       "published": "2026-11-09",
       "openalex": "https://openalex.org/W7225752529",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Benchmarking language models and agents for scientific reasoning in evolving materials laboratories"
     },
     {
@@ -1613,11 +1723,11 @@
       "repo": "M3RG-IITD/MDGYM",
       "description": "Test whether an agent can turn a molecular-dynamics request into a stable LAMMPS or GROMACS run and a correct numerical result. The tasks expose failures that compile and execute but violate the intended physics.",
       "published": "2026-05-09",
-      "citations": 9,
+      "citations": 10,
       "openalex": "https://openalex.org/W7160909247",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "MDGYM: Benchmarking AI Agents on Molecular Simulations"
     },
     {
@@ -1628,7 +1738,7 @@
       "description": "Turn a mechanics question into a finite-element calculation. Cooperating agents write, run and correct code for elasticity problems with different geometries, boundary conditions and material laws.",
       "published": "2023-11-14",
       "stars": 58,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "MechAgents: Large language model multi-agent collaborations can solve mechanics problems, generate new data, and integrate knowledge"
     },
     {
@@ -1640,8 +1750,8 @@
       "published": "2015-09-09",
       "journal_doi": "10.1103/PhysRevLett.116.090405",
       "openalex": "https://openalex.org/W2244690429",
-      "citations": 295,
-      "citations_checked": "2026-12-03",
+      "citations": 296,
+      "citations_checked": "2026-12-04",
       "title": "Automated Search for new Quantum Experiments"
     },
     {
@@ -1653,7 +1763,7 @@
       "published": "2026-11-30",
       "citations": 0,
       "openalex": "https://openalex.org/W7241958748",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Large language model agents for dispersion engineering of visible1 achromatic metalenses"
     },
     {
@@ -1664,10 +1774,10 @@
       "description": "Coordinate mesh generation, simulation and post-processing from a natural-language description of a fluid problem. The agents retrieve OpenFOAM examples and revise the case when a run fails.",
       "published": "2024-07-31",
       "openalex": "https://openalex.org/W4401306487",
-      "citations": 76,
-      "citations_checked": "2026-12-03",
+      "citations": 77,
+      "citations_checked": "2026-12-04",
       "stars": 212,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "MetaOpenFOAM: an LLM-based multi-agent framework for CFD"
     },
     {
@@ -1679,7 +1789,7 @@
       "published": "2026-03-10",
       "openalex": "https://openalex.org/W7134968984",
       "citations": 5,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "MITRA: An AI Assistant for Knowledge Retrieval in Physics Collaborations"
     },
     {
@@ -1691,10 +1801,10 @@
       "published": "2026-06-09",
       "journal_doi": "10.1088/1748-0221/21/11/P11041",
       "openalex": "https://openalex.org/W7164185517",
-      "citations": 5,
-      "citations_checked": "2026-12-03",
+      "citations": 6,
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Agentic Hybrid RAG for Evidence-Grounded Muon Collider Analysis"
     },
     {
@@ -1715,7 +1825,7 @@
       "published": "2026-11-27",
       "openalex": "https://openalex.org/W7241638825",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Agent-Based Autonomous Calibration and Control of a Neutral-Atom Quantum Processor"
     },
     {
@@ -1727,9 +1837,9 @@
       "published": "2025-10-08",
       "openalex": "https://openalex.org/W4415318097",
       "citations": 64,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 166,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "NewtonBench: Benchmarking Generalizable Scientific Law Discovery in LLM Agents"
     },
     {
@@ -1741,9 +1851,9 @@
       "published": "2026-05-13",
       "citations": 3,
       "openalex": "https://openalex.org/W7161538517",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 7,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "NIMO Controller: a self-driving laboratory orchestrator based on the Model Context Protocol"
     },
     {
@@ -1754,7 +1864,7 @@
       "description": "Compare models on bilingual physics and mathematics competition problems with expert solutions. The physics subset includes questions that require both text and diagrams.",
       "published": "2024-02-21",
       "stars": 201,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "OlympiadBench: A Challenging Benchmark for Promoting AGI with Olympiad-Level Bilingual Multimodal Scientific Problems"
     },
     {
@@ -1764,11 +1874,11 @@
       "repo": "Onnes-Research/onnes",
       "description": "Investigate faults in a simulated dilution refrigerator before trying a diagnosis on hardware. Its digital twin combines a cooling model with noise patterns learned from a real refrigerator.",
       "published": "2026-07-07",
-      "citations": 0,
+      "citations": 1,
       "openalex": "https://openalex.org/W7167729128",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Onnes: A Physics-Grounded Multi-Agent LLM Simulator for Cryogenic Fault Diagnosis in Quantum Computing Infrastructure"
     },
     {
@@ -1781,7 +1891,7 @@
       "journal_doi": "10.1063/5.0257555",
       "openalex": "https://openalex.org/W4408150519",
       "citations": 136,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "OpenFOAMGPT: a RAG-Augmented LLM Agent for OpenFOAM-Based Computational Fluid Dynamics"
     },
     {
@@ -1791,9 +1901,9 @@
       "repo": null,
       "description": "Ask an agent to work on an unresolved problem from mathematics or theoretical physics. Each of the 82 tasks supplies assumptions, research context and what is already known.",
       "published": "2026-10-08",
-      "citations": 13,
+      "citations": 15,
       "openalex": "https://openalex.org/W7221079164",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "OpenProblemBench: Benchmarking AI on Open Problems in the Foundational Theoretical Sciences"
     },
     {
@@ -1816,7 +1926,7 @@
       "published": "2026-11-30",
       "citations": 0,
       "openalex": "https://openalex.org/W7242012367",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "OpenQlaw-v2: A Unified Agentic AI Assistant for Analysis of 2D Quantum Materials"
     },
     {
@@ -1827,9 +1937,9 @@
       "repo": null,
       "published": "2026-06-27",
       "journal_doi": "10.1038/s44304-026-00262-z",
-      "citations": 0,
+      "citations": 1,
       "openalex": "https://openalex.org/W7204267672",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "An Agentic Interface for End-to-End Probabilistic Seismic Hazard and Risk Analysis"
     },
     {
@@ -1839,8 +1949,8 @@
       "repo": "AkariAsai/OpenScholar",
       "description": "Get a cited answer to a scientific question, then inspect the passages behind it. The paper evaluates the system on expert-written questions in physics and other fields.",
       "published": "2024-11-21",
-      "stars": 1698,
-      "stars_checked": "2026-12-03",
+      "stars": 1699,
+      "stars_checked": "2026-12-04",
       "title": "OpenScholar: Synthesizing Scientific Literature with Retrieval-augmented LMs"
     },
     {
@@ -1852,7 +1962,7 @@
       "published": "2026-02-27",
       "citations": 4,
       "openalex": "https://openalex.org/W7133217982",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "OPTIAGENT: A Physics-Driven Agentic Framework for Automated Optical Design"
     },
     {
@@ -1865,7 +1975,7 @@
       "journal_doi": "10.1007/978-3-031-97207-2_2",
       "openalex": "https://openalex.org/W4415081517",
       "citations": 4,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Introducing ORKG ASK: an AI-driven Scholarly Literature Search and Exploration System Taking a Neuro-Symbolic Approach"
     },
     {
@@ -1877,7 +1987,7 @@
       "published": "2026-07-01",
       "openalex": "https://openalex.org/W7167039892",
       "citations": 7,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Multi-Turn Agentic Scientific Literature Search via Workflow Induction"
     },
     {
@@ -1887,7 +1997,7 @@
       "arxiv": "2312.07559",
       "description": "An agent retrieves scientific papers to answer research questions.",
       "published": "2023-12-08",
-      "citations": 405,
+      "citations": 406,
       "openalex": "https://openalex.org/W4389761608",
       "citations_checked": "2026-12-04"
     },
@@ -1899,10 +2009,10 @@
       "description": "Ask a question across full-text papers and follow the answer back to its evidence. The authors also test how well it spots apparently contradictory results.",
       "published": "2024-09-10",
       "openalex": "https://openalex.org/W4403795293",
-      "citations": 320,
-      "citations_checked": "2026-12-03",
-      "stars": 9731,
-      "stars_checked": "2026-12-03",
+      "citations": 321,
+      "citations_checked": "2026-12-04",
+      "stars": 9738,
+      "stars_checked": "2026-12-04",
       "title": "Language agents achieve superhuman synthesis of scientific knowledge"
     },
     {
@@ -1923,7 +2033,7 @@
       "published": "2026-11-09",
       "openalex": "https://openalex.org/W7225734809",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "PARIS: A multi-agent LLM framework for end-to-end, PRISMA-guided systematic literature reviews with pre-synthesis corpus quality assessment"
     },
     {
@@ -1934,7 +2044,7 @@
       "description": "Give the agent a paper-finding request with several conditions. It searches for candidates, follows their references and selects papers that satisfy the request.",
       "published": "2025-01-17",
       "stars": 1673,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "PaSa: An LLM Agent for Comprehensive Academic Paper Search"
     },
     {
@@ -1947,9 +2057,9 @@
       "journal_doi": "10.3847/1538-4365/ad7c43",
       "openalex": "https://openalex.org/W4404902168",
       "citations": 42,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "pathfinder: A Semantic Framework for Literature Review and Knowledge Discovery in Astronomy"
     },
     {
@@ -1961,9 +2071,9 @@
       "published": "2026-06-05",
       "openalex": "https://openalex.org/W7163998200",
       "citations": 3,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 4,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "PDE-Agents: An LLM-Orchestrated Multi-Agent Framework for Automated Finite Element Simulations with Knowledge Graph-Augmented Reasoning"
     },
     {
@@ -1973,7 +2083,10 @@
       "repo": null,
       "description": "Keep a long simulation of flow past a cylinder in step with vortex shedding. The workflow samples a higher-fidelity solver briefly and uses its frequency estimate to correct drift in the cheaper calculation.",
       "published": "2026-12-01",
-      "title": "Agentic Orchestration of Hybrid Physics-Machine Learning Solvers for Periodic Wake Flows"
+      "title": "Agentic Orchestration of Hybrid Physics-Machine Learning Solvers for Periodic Wake Flows",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7242030171",
+      "citations_checked": "2026-12-04"
     },
     {
       "name": "PerovAgent",
@@ -1984,9 +2097,9 @@
       "published": "2026-11-25",
       "citations": 0,
       "openalex": "https://openalex.org/W7240047333",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 1,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals"
     },
     {
@@ -2007,7 +2120,7 @@
       "published": "2026-09-23",
       "citations": 0,
       "openalex": "https://openalex.org/W7214195317",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Photonics-GCCE: group collaborative-competitive evolution multi-agent framework for universal and autonomous optical design"
     },
     {
@@ -2018,7 +2131,7 @@
       "description": "Give a model a physical scenario and score its mathematical answer. Its expression-based metric grants partial credit for similar formulas, alongside conventional exact-answer comparisons.",
       "published": "2025-04-22",
       "stars": 25,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "PHYBench: Holistic Evaluation of Physical Perception and Reasoning in Large Language Models"
     },
     {
@@ -2030,9 +2143,9 @@
       "published": "2026-06-12",
       "citations": 2,
       "openalex": "https://openalex.org/W7164845028",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 0,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Large Language Model Based Agent for Automated Discovery in Computational Physics"
     },
     {
@@ -2044,7 +2157,7 @@
       "published": "2026-10-23",
       "openalex": "https://openalex.org/W7223664145",
       "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "PHYRD: A Living Benchmark for Reproducing and Extending Theoretical Physics Research"
     },
     {
@@ -2056,9 +2169,9 @@
       "published": "2026-06-17",
       "openalex": "https://openalex.org/W7165173206",
       "citations": 4,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 8,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Deep Research in Physical Sciences: A Multi-Agent Framework and Comprehensive Benchmark"
     },
     {
@@ -2070,9 +2183,9 @@
       "published": "2026-10-15",
       "openalex": "https://openalex.org/W7222602351",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 4,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "From Research Goals to Scientific Closure: Evaluating Agents Through Evidence-Supported Physics Research"
     },
     {
@@ -2083,7 +2196,7 @@
       "description": "Test an agent that can run virtual experiments to discover a physical law. The environments vary what it knows in advance, so you can measure the value of its next experiment.",
       "published": "2025-07-21",
       "stars": 104,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "PhysGym: Benchmarking LLMs in Interactive Physics Discovery with Controlled Priors"
     },
     {
@@ -2095,7 +2208,7 @@
       "published": "2026-07-28",
       "openalex": "https://openalex.org/W7171720107",
       "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "AI's Capability in Assisting Scientific Research in Physics, Astrophysics, and Cosmology I: Literature Review"
     },
     {
@@ -2107,7 +2220,7 @@
       "published": "2025-05-21",
       "openalex": "https://openalex.org/W4416488758",
       "citations": 14,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "PhysicsArena: The First Multimodal Physics Reasoning Benchmark Exploring Variable, Process, and Solution Dimensions"
     },
     {
@@ -2117,11 +2230,11 @@
       "repo": "sjtu-sai-agents/PhysMaster",
       "description": "Try several approaches to reproducing a difficult physics calculation and retain useful intermediate work across attempts. The authors evaluated PhysMaster on research tasks drawn from Physical Review Letters.",
       "published": "2025-12-22",
-      "citations": 30,
+      "citations": 32,
       "openalex": "https://openalex.org/W7117242258",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 4,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "PhysMaster: Building an Autonomous AI Physicist for Theoretical and Computational Physics Research"
     },
     {
@@ -2133,7 +2246,7 @@
       "published": "2026-05-13",
       "openalex": "https://openalex.org/W7161246614",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Physics-R1: An Audited Olympiad Corpus and Released Verifiers for Visual Physics Reasoning"
     },
     {
@@ -2154,8 +2267,28 @@
       "published": "2025-06-21",
       "openalex": "https://openalex.org/W4416259951",
       "citations": 46,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "PhysUniBench: A Multi-Modal Physics Reasoning Benchmark at Undergraduate Level"
+    },
+    {
+      "name": "PhysVideo and PhysSpec",
+      "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+      "category": "Benchmarks",
+      "arxiv": "2612.03471",
+      "repo": "LiXin97/PhysVideo",
+      "description": "Generate a rigid-body video by simulating first, measuring acceleration, period and rebound after rendering, and retrying when they disagree. PhysSpec supplies 600 tasks and a stricter independent check of both the program and rendered motion.",
+      "links": [
+        {
+          "label": "Project",
+          "url": "https://lixin.ai/PhysVideo"
+        }
+      ],
+      "published": "2026-12-02",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7242469114",
+      "citations_checked": "2026-12-04",
+      "stars": 0,
+      "stars_checked": "2026-12-04"
     },
     {
       "name": "PhyX",
@@ -2166,9 +2299,9 @@
       "published": "2025-05-21",
       "openalex": "https://openalex.org/W4417415275",
       "citations": 63,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 55,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "PhyX: Does Your Model Have the \"Wits\" for Physical Reasoning?"
     },
     {
@@ -2179,10 +2312,10 @@
       "description": "Give an agent a physics paper and ask it to implement the method from scratch. Thirty expert-curated tasks compare its numerical results with the publication.",
       "published": "2026-03-29",
       "openalex": "https://openalex.org/W7147290585",
-      "citations": 16,
-      "citations_checked": "2026-12-03",
+      "citations": 17,
+      "citations_checked": "2026-12-04",
       "stars": 6,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "PRBench: End-to-end Paper Reproduction in Physics Research"
     },
     {
@@ -2194,7 +2327,7 @@
       "published": "2026-10-01",
       "citations": 0,
       "openalex": "https://openalex.org/W7216273747",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "ProbeAudit: Evaluating the Reliability of Experiment Selection in AI Scientists"
     },
     {
@@ -2206,9 +2339,9 @@
       "published": "2026-10-15",
       "openalex": "https://openalex.org/W7222754474",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 1,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "PTagent: An LLM-assisted tool for finite-temperature model construction in cosmological phase transitions"
     },
     {
@@ -2221,9 +2354,9 @@
       "journal_doi": "10.22331/q-2023-12-12-1204",
       "openalex": "https://openalex.org/W4389625446",
       "citations": 58,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 211,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Digital Discovery of 100 diverse Quantum Experiments with PyTheus"
     },
     {
@@ -2242,9 +2375,9 @@
       "description": "Check quantum programs with classical variables in Lean 4. Its library links program proofs to verified rules of quantum Hoare logic, demonstrated with the help of a supervised prover agent.",
       "repo": null,
       "published": "2026-10-13",
-      "citations": 6,
+      "citations": 7,
       "openalex": "https://openalex.org/W7221810211",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "QEDIA: Quantum Program Verification in Lean"
     },
     {
@@ -2256,7 +2389,7 @@
       "published": "2026-04-01",
       "openalex": "https://openalex.org/W7154683402",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Grading the Unspoken: Evaluating Tacit Reasoning in Quantum Field Theory and String Theory with LLMs"
     },
     {
@@ -2267,8 +2400,8 @@
       "description": "Grade calculations in quantum field theory against closed-form reference answers. The 75 problems help distinguish mistakes in conventions or algebra from gaps in the underlying physics.",
       "published": "2026-10-23",
       "openalex": "https://openalex.org/W7223947972",
-      "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations": 4,
+      "citations_checked": "2026-12-04",
       "title": "LLMs Can Tackle High Energy Theoretical Physics, yet Gaps Remain: Part I, Quantum Field Theory"
     },
     {
@@ -2278,9 +2411,12 @@
       "repo": "qiboteam/qibocal-mcp",
       "description": "Give an agent access to Qibocal’s superconducting-qubit calibration routines. Trial settings stay separate from accepted changes, so a physicist can review the history of a calibration.",
       "published": "2026-12-01",
-      "stars": 0,
-      "stars_checked": "2026-12-03",
-      "title": "qibocal-mcp: connecting LLM agents to an open-source calibration framework for superconducting qubits"
+      "stars": 1,
+      "stars_checked": "2026-12-04",
+      "title": "qibocal-mcp: connecting LLM agents to an open-source calibration framework for superconducting qubits",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7242141508",
+      "citations_checked": "2026-12-04"
     },
     {
       "name": "Qiskit QuantumKatas",
@@ -2291,9 +2427,9 @@
       "published": "2026-05-26",
       "openalex": "https://openalex.org/W7162576742",
       "citations": 7,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 10,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Qiskit QuantumKatas: Adapting Microsoft's Quantum Computing exercises for LLM evaluation"
     },
     {
@@ -2305,7 +2441,7 @@
       "published": "2026-04-29",
       "citations": 13,
       "openalex": "https://openalex.org/W7159568751",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "End-to-end autonomous scientific discovery on a real optical platform"
     },
     {
@@ -2317,7 +2453,7 @@
       "published": "2026-09-04",
       "citations": 0,
       "openalex": "https://openalex.org/W7211920190",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Qlippy: A Retrieval-Augmented GenAI Assistant for Reproducible Quantum Workflows and Experiment Tracking"
     },
     {
@@ -2329,7 +2465,7 @@
       "published": "2026-03-13",
       "citations": 1,
       "openalex": "https://openalex.org/W7136898322",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "From Experiments to Expertise: Scientific Knowledge Consolidation for AI-Driven Computational Physics"
     },
     {
@@ -2341,7 +2477,7 @@
       "published": "2025-12-19",
       "openalex": "https://openalex.org/W7117241662",
       "citations": 6,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "QMBench: A Research Level Benchmark for Quantum Materials Research"
     },
     {
@@ -2351,9 +2487,9 @@
       "repo": null,
       "description": "Describe a quantum calibration task in ordinary language while a rule engine handles the timing-sensitive measurements. The paper demonstrates the split between planning and execution with a single-qubit tune-up.",
       "published": "2026-09-04",
-      "citations": 0,
+      "citations": 1,
       "openalex": "https://openalex.org/W7211881282",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "QMClaw: A Scalable General-purpose Framework for Quantum Measurement and Control"
     },
     {
@@ -2364,10 +2500,10 @@
       "description": "Run the same quantum-programming task in Qiskit, Cirq and PennyLane. Its executable tests help separate errors in the quantum algorithm from errors specific to one library.",
       "published": "2026-03-25",
       "openalex": "https://openalex.org/W7154157285",
-      "citations": 11,
-      "citations_checked": "2026-12-03",
+      "citations": 12,
+      "citations_checked": "2026-12-04",
       "stars": 8,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "QuanBench+: A Unified Multi-Framework Benchmark for LLM-Based Quantum Code Generation"
     },
     {
@@ -2380,9 +2516,9 @@
       "journal_doi": "10.1088/1367-2630/ac68ff",
       "openalex": "https://openalex.org/W4224292343",
       "citations": 24,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 22,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Quantum Model Learning Agent: characterisation of quantum systems through machine learning"
     },
     {
@@ -2394,9 +2530,9 @@
       "published": "2026-10-22",
       "openalex": "https://openalex.org/W7223708777",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 11,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "QuantumMatterExplorer: An Autonomous Agent for the Discovery of Quantum Many-Body Phases of Matter"
     },
     {
@@ -2407,7 +2543,7 @@
       "description": "Coordinate atomistic calculations that span density-functional theory, machine-learned potentials, molecular dynamics and Monte Carlo methods. The paper follows applications from material assessment to photocatalyst screening.",
       "published": "2026-01-30",
       "stars": 21,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "QUASAR: A Universal Autonomous System for Atomistic Simulation and a Benchmark of Its Capabilities"
     },
     {
@@ -2419,9 +2555,9 @@
       "published": "2026-11-01",
       "openalex": "https://openalex.org/W7225199133",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 5,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Qubrio: High-Performance Quantum Compilation via Multi-Agent LLM Collaboration"
     },
     {
@@ -2433,7 +2569,7 @@
       "published": "2026-05-18",
       "citations": 15,
       "openalex": "https://openalex.org/W7161682443",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Qumus: Realization of An Embodied AI Quantum Material Experimentalist"
     },
     {
@@ -2445,7 +2581,7 @@
       "published": "2026-11-24",
       "openalex": "https://openalex.org/W7239805251",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "QuOptLab: Advancing Quantum Optics Experiments with an AI Agent"
     },
     {
@@ -2474,8 +2610,28 @@
       "published": "2025-11-23",
       "openalex": "https://openalex.org/W4416777434",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Reasoning With a Star: A Heliophysics Dataset and Benchmark for Agentic Scientific Reasoning"
+    },
+    {
+      "name": "REE",
+      "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+      "category": "Benchmarks",
+      "arxiv": "2611.34646",
+      "repo": "TokenWave-AI/REE",
+      "description": "Give an agent up to 12 hours to improve a working solution on 100 expert-reviewed research problems, then score it on held-out data against a runnable expert method. The benchmark covers 23 domains across five scientific areas.",
+      "links": [
+        {
+          "label": "Dataset",
+          "url": "https://huggingface.co/datasets/TokenWave-AI/REE"
+        }
+      ],
+      "published": "2026-11-25",
+      "citations": 0,
+      "openalex": "https://openalex.org/W7240085439",
+      "citations_checked": "2026-12-04",
+      "stars": 4,
+      "stars_checked": "2026-12-04"
     },
     {
       "name": "ReplicationBench",
@@ -2485,7 +2641,7 @@
       "description": "Ask an agent to replicate published astrophysics results. Tasks developed with the original authors check both the numerical outcome and fidelity to the method.",
       "published": "2025-10-28",
       "stars": 11,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "ReplicationBench: Can AI Agents Replicate Astrophysics Research Papers?"
     },
     {
@@ -2497,7 +2653,7 @@
       "published": "2026-03-15",
       "openalex": "https://openalex.org/W7137872063",
       "citations": 3,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "ResearchPilot: A Local-First Multi-Agent System for Literature Synthesis and Related Work Drafting"
     },
     {
@@ -2508,10 +2664,10 @@
       "description": "Ask for an event selection, histogram, fit or significance estimate in plain language. RooAgent calls PyROOT analysis functions and includes an example using ATLAS four-lepton data.",
       "published": "2026-05-17",
       "openalex": "https://openalex.org/W7161704131",
-      "citations": 13,
-      "citations_checked": "2026-12-03",
+      "citations": 14,
+      "citations_checked": "2026-12-04",
       "stars": 5,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "RooAgent: An LLM Agent for Root-Based High Energy Physics Analysis"
     },
     {
@@ -2523,7 +2679,7 @@
       "published": "2026-11-11",
       "openalex": "https://openalex.org/W7225984437",
       "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving"
     },
     {
@@ -2543,8 +2699,8 @@
       "description": "Test which kinds of critique help with a difficult theoretical physics derivation. One model proposes a solution, a second critiques it and a judge compares the transcript with a reference solution.",
       "published": "2026-05-07",
       "openalex": "https://openalex.org/W7160852038",
-      "citations": 4,
-      "citations_checked": "2026-12-03",
+      "citations": 5,
+      "citations_checked": "2026-12-04",
       "title": "When Does Critique Improve AI-Assisted Theoretical Physics? SCALAR: Structured Critic--Actor Loop for Agentic Reasoning"
     },
     {
@@ -2555,10 +2711,10 @@
       "description": "Evaluate how an agent chains scientific tools to answer a question. Its multistep tasks are useful when choosing a model for a workflow that depends on intermediate tool outputs.",
       "published": "2026-02-13",
       "openalex": "https://openalex.org/W7129076256",
-      "citations": 26,
-      "citations_checked": "2026-12-03",
+      "citations": 28,
+      "citations_checked": "2026-12-04",
       "stars": 50,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "SciAgentGym: Benchmarking Multi-Step Scientific Tool-use in LLM Agents"
     },
     {
@@ -2569,10 +2725,10 @@
       "description": "Compare science problem-solving strategies on college-level exercises drawn from textbooks. The benchmark includes physics questions that require numerical calculation.",
       "published": "2023-07-20",
       "openalex": "https://openalex.org/W4385002382",
-      "citations": 516,
-      "citations_checked": "2026-12-03",
+      "citations": 518,
+      "citations_checked": "2026-12-04",
       "stars": 137,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "SciBench: Evaluating College-Level Scientific Problem-Solving Abilities of Large Language Models"
     },
     {
@@ -2583,7 +2739,7 @@
       "description": "Ask a model to implement a scientific calculation one subproblem at a time. Scientist-written tests let you identify which mathematical or programming step caused the end-to-end answer to fail.",
       "published": "2024-07-18",
       "stars": 246,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "SciCode: A Research Coding Benchmark Curated by Scientists"
     },
     {
@@ -2595,9 +2751,9 @@
       "published": "2026-08-05",
       "openalex": "https://openalex.org/W7197037730",
       "citations": 6,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 16,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "SciCode-Verified: How Benchmark Defects Underestimated the Scientific-Coding Ability of Language Models"
     },
     {
@@ -2608,10 +2764,10 @@
       "description": "Test whether an agent can write and run an analysis from a research task and its data. The tasks are drawn from published studies and include checks on the resulting outputs.",
       "published": "2024-10-07",
       "openalex": "https://openalex.org/W4403324055",
-      "citations": 498,
-      "citations_checked": "2026-12-03",
+      "citations": 508,
+      "citations_checked": "2026-12-04",
       "stars": 190,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery"
     },
     {
@@ -2624,9 +2780,9 @@
       "journal_doi": "10.1103/xnqc-q6nt",
       "openalex": "https://openalex.org/W7162080497",
       "citations": 21,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 27,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Agentic Exploration of Physics Models"
     },
     {
@@ -2638,7 +2794,7 @@
       "published": "2025-12-28",
       "openalex": "https://openalex.org/W7124430796",
       "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "SciNets: Graph-Constrained Multi-Hop Reasoning for Scientific Literature Synthesis"
     },
     {
@@ -2655,10 +2811,10 @@
       ],
       "published": "2025-07-09",
       "openalex": "https://openalex.org/W4416283327",
-      "citations": 7,
-      "citations_checked": "2026-12-03",
+      "citations": 8,
+      "citations_checked": "2026-12-04",
       "stars": 7,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics"
     },
     {
@@ -2670,7 +2826,7 @@
       "published": "2025-06-15",
       "openalex": "https://openalex.org/W4415112190",
       "citations": 23,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "SciSage: A Multi-Agent Framework for High-Quality Scientific Survey Generation"
     },
     {
@@ -2682,7 +2838,7 @@
       "published": "2025-09-08",
       "openalex": "https://openalex.org/W4415057210",
       "citations": 5,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Seeing the Forest Through the Trees: Knowledge Retrieval for Streamlining Particle Physics Analysis"
     },
     {
@@ -2693,7 +2849,7 @@
       "description": "Test whether an assistant can read a physics diagram closely enough to solve the problem. Most of the questions require information from the figure.",
       "published": "2025-05-25",
       "stars": 54,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "SeePhys: Does Seeing Help Thinking? -- Benchmarking Vision-Based Physics Reasoning"
     },
     {
@@ -2705,9 +2861,9 @@
       "published": "2026-05-10",
       "openalex": "https://openalex.org/W7160959495",
       "citations": 3,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 21,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "SeePhys Pro: Diagnosing Modality Transfer and Blind-Training Effects in Multimodal RLVR for Physics Reasoning"
     },
     {
@@ -2717,9 +2873,9 @@
       "description": "Search for an inspectable seismic-reconstruction algorithm. A physicist can choose which parts of an existing method the agents may change, then compare the resulting operators.",
       "repo": null,
       "published": "2026-08-18",
-      "citations": 1,
+      "citations": 2,
       "openalex": "https://openalex.org/W7203955090",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "SeisEvo: Evolution of Seismic Data Reconstruction Algorithms by Agents"
     },
     {
@@ -2730,10 +2886,10 @@
       "description": "Measure what accuracy costs when an agent tunes the parameters of a physics simulator. Twelve simulators let you compare its choices with conventional parameter scans.",
       "published": "2026-03-11",
       "openalex": "https://openalex.org/W7140216857",
-      "citations": 9,
-      "citations_checked": "2026-12-03",
+      "citations": 10,
+      "citations_checked": "2026-12-04",
       "stars": 5,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "SimulCost: A Cost-Aware Benchmark and Toolkit for Automating Physics Simulations with LLMs"
     },
     {
@@ -2745,7 +2901,7 @@
       "published": "2026-11-26",
       "citations": 0,
       "openalex": "https://openalex.org/W7241656097",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Agentic Inference of Adsorbate Configurations on Catalyst Surfaces from Vibrational Spectra"
     },
     {
@@ -2756,10 +2912,10 @@
       "description": "Build a collider analysis for a Standard Model effective field theory from a physics question. Its workflow connects event generators, detector simulation, machine-learning selection and statistical inference.",
       "published": "2026-07-24",
       "openalex": "https://openalex.org/W7171454254",
-      "citations": 6,
-      "citations_checked": "2026-12-03",
+      "citations": 8,
+      "citations_checked": "2026-12-04",
       "stars": 2,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "SMEFT-Pheno-Agent: a natural-language-driven AI agent for machine-learning-assisted Standard Model Effective Field Theory phenomenology"
     },
     {
@@ -2771,9 +2927,9 @@
       "published": "2026-09-07",
       "openalex": "https://openalex.org/W7212085565",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 4,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "SolutionsX: supergravity theories/solutions as code, with an agentic workflow for machine-verifiable physics"
     },
     {
@@ -2784,10 +2940,10 @@
       "description": "Work through a theoretical calculation with an explicit ledger of assumptions, derivations and checks. The paper shows how independent agents reviewed the steps of an F-theory calculation.",
       "published": "2026-09-28",
       "openalex": "https://openalex.org/W7214901963",
-      "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations": 2,
+      "citations_checked": "2026-12-04",
       "stars": 8,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Solver Agent: an Agentic AI Framework for Theoretical Physics Computations Applied to F-theory Uplifts of O3-planes and S-folds"
     },
     {
@@ -2799,7 +2955,7 @@
       "published": "2026-11-26",
       "citations": 0,
       "openalex": "https://openalex.org/W7241591164",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Accelerating experimental spintronics research through context provisioning for LLM agents"
     },
     {
@@ -2811,9 +2967,9 @@
       "published": "2026-04-17",
       "openalex": "https://openalex.org/W7154979744",
       "citations": 5,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 13,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "Stargazer: A Scalable Model-Fitting Benchmark Environment for AI Agents under Astrophysical Constraints"
     },
     {
@@ -2831,9 +2987,9 @@
       "published": "2026-11-17",
       "openalex": "https://openalex.org/W7236156459",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 16,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "StringQFT: A Multiuse Textbook Resource for AI-Assisted Theoretical Physics"
     },
     {
@@ -2854,7 +3010,7 @@
       "published": "2025-10-09",
       "openalex": "https://openalex.org/W4416399517",
       "citations": 14,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "SurveyG: A Multi-Agent LLM Framework with Hierarchical Citation Graph for Automated Survey Generation"
     },
     {
@@ -2866,7 +3022,7 @@
       "published": "2026-11-14",
       "openalex": "https://openalex.org/W7235414755",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "SurveyWeave: An Agentic Framework for Automated Survey Generation"
     },
     {
@@ -2878,7 +3034,7 @@
       "published": "2025-02-20",
       "openalex": "https://openalex.org/W4407814772",
       "citations": 83,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "SurveyX: Academic Survey Automation via Large Language Models"
     },
     {
@@ -2890,7 +3046,7 @@
       "published": "2025-12-05",
       "openalex": "https://openalex.org/W4417144674",
       "citations": 1,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "SymPyBench: A Dynamic Benchmark for Scientific Reasoning with Executable Python Code"
     },
     {
@@ -2902,7 +3058,7 @@
       "published": "2026-01-15",
       "openalex": "https://openalex.org/W7124427913",
       "citations": 13,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Autonomous Quantum Simulation through Large Language Model Agents"
     },
     {
@@ -2914,7 +3070,7 @@
       "published": "2026-09-11",
       "openalex": "https://openalex.org/W7213175806",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "How Good Are Frontier Models at Physics? Expert Re-Grading Reveals Broken Evaluations and Near-Saturation of Leading Benchmarks"
     },
     {
@@ -2931,8 +3087,8 @@
       ],
       "published": "2026-10-09",
       "openalex": "https://openalex.org/W7221814168",
-      "citations": 3,
-      "citations_checked": "2026-12-03",
+      "citations": 5,
+      "citations_checked": "2026-12-04",
       "title": "TheoPhysEval: Assessing AI agents at autonomous theoretical physics problem solving"
     },
     {
@@ -2966,9 +3122,9 @@
       "repo": null,
       "description": "Find and retrieve seismic waveforms across data centers from a written request. It supports both earthquake-centered searches and continuous windows of recordings.",
       "published": "2026-09-01",
-      "citations": 0,
+      "citations": 1,
       "openalex": "https://openalex.org/W7207549980",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "TREMORS: An Agentic Assistant for Multi-Datacenter Seismic Data Acquisition"
     },
     {
@@ -2980,7 +3136,7 @@
       "published": "2026-11-19",
       "openalex": "https://openalex.org/W7237172281",
       "citations": 0,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs"
     },
     {
@@ -2992,9 +3148,9 @@
       "published": "2025-02-01",
       "openalex": "https://openalex.org/W4407123504",
       "citations": 101,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 123,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "UGPhysics: A Comprehensive Benchmark for Undergraduate Physics Reasoning with Large Language Models"
     },
     {
@@ -3006,9 +3162,9 @@
       "published": "2025-08-09",
       "openalex": "https://openalex.org/W4416181417",
       "citations": 16,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "stars": 125,
-      "stars_checked": "2026-12-03",
+      "stars_checked": "2026-12-04",
       "title": "VASPilot: MCP-Facilitated Multi-Agent Intelligence for Autonomous VASP Simulations"
     },
     {
@@ -3018,9 +3174,9 @@
       "repo": null,
       "description": "Turn an expert’s qubit-calibration procedure into reusable steps with quantitative acceptance criteria. The paper tests this approach on a 112-qubit superconducting processor.",
       "published": "2026-06-21",
-      "citations": 11,
+      "citations": 12,
       "openalex": "https://openalex.org/W7165675638",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Vibe Calibration: Autonomous Bring-up of a 112-Qubit Superconducting Quantum Processor by a Skill-Orchestrating Language Agent"
     },
     {
@@ -3033,7 +3189,7 @@
       "journal_doi": "10.1016/j.asi.2026.100049",
       "openalex": "https://openalex.org/W7171950307",
       "citations": 2,
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "Vibe-FDTR: An agent-oriented framework for reproducible frequency-domain thermoreflectance data analysis"
     },
     {
@@ -3054,7 +3210,7 @@
       "published": "2026-08-17",
       "citations": 0,
       "openalex": "https://openalex.org/W7203717310",
-      "citations_checked": "2026-12-03",
+      "citations_checked": "2026-12-04",
       "title": "zenDot: An LLM-integrated quantum TCAD platform for semiconductor quantum-device design and optimization automation"
     }
   ]
