@@ -35,6 +35,8 @@ def main():
             for item in feed.findall("{http://www.w3.org/2005/Atom}entry"):
                 key = re.sub(r"v\d+$","",item.findtext("{http://www.w3.org/2005/Atom}id").split("/abs/")[-1])
                 if key not in papers: continue
+                title = item.findtext("{http://www.w3.org/2005/Atom}title")
+                if title: papers[key]["title"] = " ".join(title.split())
                 papers[key]["published"] = item.findtext("{http://www.w3.org/2005/Atom}published")[:10]
                 doi = item.findtext("{http://arxiv.org/schemas/atom}doi")
                 if doi and doi.startswith("10."): papers[key]["journal_doi"] = doi

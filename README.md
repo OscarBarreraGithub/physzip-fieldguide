@@ -1,7 +1,7 @@
 # PhysZip Field Guide
 
-Find an AI tool for the part of physics you’re working on. The [Field Guide](https://phys.zip/fieldguide) groups published research agents, literature tools, benchmarks, computation and experiment tools, and community field notes. Each entry points back to the work.
+The [field guide](https://phys.zip/fieldguide) lists arXiv papers about AI tools for physics. Browse benchmarks, autonomous research, or codebases. Each title opens the paper.
 
-[Read the agent edition](https://phys.zip/fieldguide.md) · [Public JSON](https://phys.zip/fieldguide.json) · [Search coverage](SEARCH.md)
+[Markdown edition](https://phys.zip/fieldguide.md) · [JSON edition](https://phys.zip/fieldguide.json) · [Search coverage](SEARCH.md)
 
-The guide lives in `physzip/fieldguide.json`. To suggest a tool or correction, open a pull request with a primary source and a sentence about the physics task it helps someone do. See [the editorial process](MAINTAINING.md) for search and measurement instructions.
+The records live in `physzip/fieldguide.json`. To suggest a paper or a correction, include its arXiv ID and the research task it addresses. See [Maintaining the guide](MAINTAINING.md).

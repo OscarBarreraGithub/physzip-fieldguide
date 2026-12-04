@@ -1,7 +1,6 @@
-"""Collect arXiv candidates and the publisher's Physics & Prompts RSS, for editorial review."""
+"""Collect arXiv candidates for editorial review."""
 import argparse
 import datetime as dt
-import email.utils
 import json
 import sys
 import time
@@ -68,7 +67,7 @@ def main():
     parser.add_argument("--output",type=Path,required=True)
     args = parser.parse_args()
     if args.since: dt.date.fromisoformat(args.since)
-    out = {"checked":dt.datetime.now(dt.timezone.utc).date().isoformat(),"since":args.since,"queries":{},"papers":{},"community":[],"errors":{}}
+    out = {"checked":dt.datetime.now(dt.timezone.utc).date().isoformat(),"since":args.since,"queries":{},"papers":{},"errors":{}}
     for name,query in QUERIES.items():
         try:
             total, records = search(query,args.since)
@@ -77,16 +76,8 @@ def main():
             print(name,len(records),flush=True)
         except Exception as exc:
             out["errors"][name]=str(exc)
-    try:
-        feed = read_feed("https://physicsandprompts.com/rss/")
-        for item in feed.findall("./channel/item"):
-            date = email.utils.parsedate_to_datetime(item.findtext("pubDate")).date().isoformat()
-            if not args.since or date >= args.since:
-                out["community"].append({"title":clean(item.findtext("title")),"url":item.findtext("link"),"date":date})
-    except Exception as exc:
-        out["errors"]["Physics & Prompts RSS"]=str(exc)
     args.output.write_text(json.dumps(out,ensure_ascii=False),encoding="utf-8")
-    print("Unique arXiv candidates",len(out["papers"]),"RSS articles",len(out["community"]),"errors",out["errors"])
+    print("Unique arXiv candidates",len(out["papers"]),"errors",out["errors"])
     return bool(out["errors"])
 
 if __name__ == "__main__":
