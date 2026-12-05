@@ -393,6 +393,18 @@
       "title": "Improving astroBERT using Semantic Textual Similarity"
     },
     {
+      "name": "AstroCLIP",
+      "category": "Computation & experiments",
+      "arxiv": "2310.03024",
+      "repo": "PolymathicAI/AstroCLIP",
+      "description": "Learn a shared representation of galaxy images and spectra with self-supervised encoders and cross-modal contrastive training. The embeddings support similarity search and estimation of redshift and other galaxy properties without task-specific fine-tuning.",
+      "published": "2023-10-04",
+      "journal_doi": "10.1093/mnras/stae1450",
+      "stars": 182,
+      "stars_checked": "2026-12-04",
+      "title": "AstroCLIP: A Cross-Modal Foundation Model for Galaxies"
+    },
+    {
       "name": "AstroGenesis",
       "category": "Research agents",
       "arxiv": "2609.28579",
@@ -450,6 +462,17 @@
       "title": "AstroLLaMA-Chat: Scaling AstroLLaMA with Conversational and Diverse Datasets"
     },
     {
+      "name": "AstroLLaVA",
+      "category": "Computation & experiments",
+      "arxiv": "2504.08583",
+      "repo": "UniverseTBD/AstroLLaVA",
+      "description": "Fine-tune a vision-language model on about 30,000 astronomical images with captions and question-answer pairs. The model is evaluated on astronomical visual question answering and released with its training code and data.",
+      "published": "2025-04-11",
+      "stars": 9,
+      "stars_checked": "2026-12-04",
+      "title": "AstroLLaVA: towards the unification of astronomical data and natural language"
+    },
+    {
       "name": "AstroMLab astronomy benchmark",
       "category": "Benchmarks",
       "arxiv": "2407.11194",
@@ -472,6 +495,26 @@
       "description": "Test a model on 621 expert-reviewed questions about astronomical images across six specialties. The subject breakdown helps identify which kinds of observations it interprets reliably.",
       "published": "2025-09-29",
       "title": "AstroMMBench: A Benchmark for Evaluating Multimodal Large Language Models Capabilities in Astronomy"
+    },
+    {
+      "name": "Astronomy domain-specialization benchmark",
+      "category": "Benchmarks",
+      "arxiv": "2609.17644",
+      "repo": null,
+      "description": "Evaluate general-purpose and astronomy-specialized language models on 300 free-response astronomy questions, including text-only and image-linked problems. The study tests when domain specialization improves open-ended scientific reasoning.",
+      "published": "2026-09-15",
+      "title": "Rethinking Domain Specialization for Open-Ended Scientific Reasoning in Astronomy Language Models"
+    },
+    {
+      "name": "AstroPT",
+      "category": "Computation & experiments",
+      "arxiv": "2405.14930",
+      "repo": "Smith42/astroPT",
+      "description": "Pretrain autoregressive transformers on 8.6 million galaxy images and study how astronomical representations scale with model size. The released models, weights and training code support representation extraction and downstream fine-tuning.",
+      "published": "2024-05-23",
+      "stars": 50,
+      "stars_checked": "2026-12-04",
+      "title": "AstroPT: Scaling Large Observation Models for Astronomy"
     },
     {
       "name": "AstroRAG",
@@ -503,6 +546,15 @@
       "published": "2024-11-13",
       "journal_doi": "10.1038/s41598-025-97131-y",
       "title": "AstroMLab 3: Achieving GPT-4o Level Performance in Astronomy with a Specialized 8B-Parameter Large Language Model"
+    },
+    {
+      "name": "AstroSpecLM",
+      "category": "Computation & experiments",
+      "arxiv": "2609.07102",
+      "repo": null,
+      "description": "Connect one-dimensional DESI spectra to a language model using fact-mediated instruction data. The model performs spectral classification and redshift estimation while producing explanations grounded in specific spectral features.",
+      "published": "2026-09-07",
+      "title": "AstroSpecLM: A Spectrum-Language Model for Evidence-Grounded Astronomical Spectral Analysis"
     },
     {
       "name": "AstroTutor",
@@ -1512,6 +1564,21 @@
       "citations_checked": "2026-12-04",
       "stars": 1,
       "stars_checked": "2026-12-04"
+    },
+    {
+      "name": "INDUS",
+      "category": "Literature & retrieval",
+      "arxiv": "2405.10725",
+      "repo": null,
+      "description": "Train scientific encoder and retrieval models on corpora spanning physics, astrophysics, heliophysics, planetary science and related NASA science domains. The suite includes contrastively trained text embeddings and information-retrieval benchmarks for scientific search.",
+      "published": "2024-05-17",
+      "links": [
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/nasa-impact"
+        }
+      ],
+      "title": "INDUS: Effective and Efficient Language Models for Scientific Applications"
     },
     {
       "name": "InferA",
@@ -3013,17 +3080,6 @@
       "title": "Agentic Exploration of Physics Models"
     },
     {
-      "name": "SciNCL",
-      "category": "Literature & retrieval",
-      "arxiv": "2202.06671",
-      "repo": "malteos/scincl",
-      "description": "Use citation-graph neighborhoods to sample difficult positive and negative examples for scientific paper embeddings. The resulting model improves on prior representations on SciDocs.",
-      "published": "2022-02-14",
-      "stars": 81,
-      "stars_checked": "2026-12-04",
-      "title": "Neighborhood Contrastive Learning for Scientific Document Representations with Citation Embeddings"
-    },
-    {
       "name": "SciNets",
       "category": "Literature & retrieval",
       "arxiv": "2601.09727",
@@ -3185,26 +3241,24 @@
       "title": "Solver Agent: an Agentic AI Framework for Theoretical Physics Computations Applied to F-theory Uplifts of O3-planes and S-folds"
     },
     {
-      "name": "SPECTER",
-      "category": "Literature & retrieval",
-      "arxiv": "2004.07180",
-      "repo": "allenai/specter",
-      "description": "Encode scientific papers using citation-informed training for document similarity, recommendation and classification. The paper introduces SciDocs to evaluate scientific document representations across seven tasks.",
-      "published": "2020-04-15",
-      "stars": 597,
+      "name": "Spec-o3",
+      "category": "Computation & experiments",
+      "arxiv": "2601.06498",
+      "repo": "Maxwell-Jia/spec-o3",
+      "description": "Post-train a vision-language agent to inspect astronomical spectra by selecting diagnostic wavelength regions and using visualization tools. Supervised training on expert trajectories and reinforcement learning improve rare-object vetting across multiple spectroscopic surveys.",
+      "published": "2026-01-10",
+      "stars": 4,
       "stars_checked": "2026-12-04",
-      "title": "SPECTER: Document-level Representation Learning using Citation-informed Transformers"
+      "title": "Spec-o3: A Tool-Augmented Vision-Language Agent for Rare Celestial Object Candidate Vetting via Automated Spectral Inspection"
     },
     {
-      "name": "SPECTER2 / SciRepEval",
-      "category": "Benchmarks",
-      "arxiv": "2211.13308",
-      "repo": "allenai/SPECTER2",
-      "description": "Evaluate scientific document embeddings on 24 tasks spanning classification, regression, ranking and search. The released SPECTER2 models use task-specific adapters to produce different representations of the same paper.",
-      "published": "2022-11-23",
-      "stars": 146,
-      "stars_checked": "2026-12-04",
-      "title": "SciRepEval: A Multi-Format Benchmark for Scientific Document Representations"
+      "name": "Spectra as Language",
+      "category": "Computation & experiments",
+      "arxiv": "2605.22162",
+      "repo": null,
+      "description": "Treat stellar spectra as sequences for a two-stage language-model framework that estimates stellar parameters and elemental abundances. Scaling experiments test how inference accuracy changes with training-data size.",
+      "published": "2026-05-21",
+      "title": "Spectra as Language: Large Language Models for Scalable Stellar Parameter and Abundance Inference"
     },
     {
       "name": "Spintronics context provisioning",
