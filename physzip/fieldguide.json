@@ -74,6 +74,18 @@
       "title": "Agentic AI for operating scientific instruments for nanoscale characterization"
     },
     {
+      "name": "Agent-Q",
+      "category": "Computation & experiments",
+      "arxiv": "2504.11109",
+      "repo": "LinuzJ/quantum-code-generation",
+      "description": "Fine-tune language models on 14,000 quantum circuits to generate parameterized OpenQASM circuits and initial parameters for optimization. The evaluation checks syntax, expectation values and output distributions.",
+      "published": "2025-04-15",
+      "journal_doi": "10.1109/QCE65121.2025.00179",
+      "stars": 14,
+      "stars_checked": "2026-12-04",
+      "title": "Agent-Q: Fine-Tuning Large Language Models for Quantum Circuit Generation and Optimization"
+    },
+    {
       "name": "Agent4MR",
       "category": "Computation & experiments",
       "arxiv": "2604.13282",
@@ -336,6 +348,15 @@
       "title": "ASTRA: An Autonomous Framework for Physics-Validated Analysis and Hypothesis Generation in Astrophysics"
     },
     {
+      "name": "Astro-HEP-BERT",
+      "category": "Literature & retrieval",
+      "arxiv": "2411.14877",
+      "repo": null,
+      "description": "Continue BERT training on 21.84 million paragraphs from astronomy and high-energy physics papers to study contextual word meanings. Preliminary evaluations cover word-sense disambiguation, induction and semantic change.",
+      "published": "2024-11-22",
+      "title": "Astro-HEP-BERT: A bidirectional language model for studying the meanings of concepts in astrophysics and high energy physics"
+    },
+    {
       "name": "Astro2Method",
       "category": "Benchmarks",
       "arxiv": "2610.30282",
@@ -346,6 +367,30 @@
       "citations": 0,
       "citations_checked": "2026-12-04",
       "title": "Astro2Method: Benchmarking LLMs on Machine Learning Method Selection in Astronomy"
+    },
+    {
+      "name": "astroBERT",
+      "category": "Literature & retrieval",
+      "arxiv": "2112.00590",
+      "repo": null,
+      "description": "Develop an astronomy-specific BERT for identifying and disambiguating entities in the NASA Astrophysics Data System. Preliminary named-entity recognition results improve on general BERT.",
+      "published": "2021-12-01",
+      "title": "Building astroBERT, a language model for Astronomy & Astrophysics"
+    },
+    {
+      "name": "astroBERT semantic similarity",
+      "category": "Literature & retrieval",
+      "arxiv": "2212.00744",
+      "repo": null,
+      "description": "Release an astrophysics language model that improves named-entity recognition over BERT and SciBERT. The paper proposes using citation context to train semantic embeddings as future work.",
+      "links": [
+        {
+          "label": "Model",
+          "url": "https://huggingface.co/adsabs/astroBERT"
+        }
+      ],
+      "published": "2022-11-29",
+      "title": "Improving astroBERT using Semantic Textual Similarity"
     },
     {
       "name": "AstroGenesis",
@@ -364,6 +409,45 @@
       "citations": 1,
       "citations_checked": "2026-12-04",
       "title": "AstroGenesis: A Domain-Specific Multi-Agent AI for Astrophysical Research"
+    },
+    {
+      "name": "AstroLLaMA",
+      "category": "Literature & retrieval",
+      "arxiv": "2309.06126",
+      "repo": null,
+      "description": "Adapt Llama-2-7B to more than 300,000 astronomy abstracts, reducing domain perplexity and exploring abstract completion and document embeddings. The embedding comparison is illustrative rather than a comprehensive retrieval benchmark.",
+      "links": [
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/universeTBD"
+        }
+      ],
+      "published": "2023-09-12",
+      "title": "AstroLLaMA: Towards Specialized Foundation Models in Astronomy"
+    },
+    {
+      "name": "AstroLLaMA-2-70B",
+      "category": "Literature & retrieval",
+      "arxiv": "2409.19750",
+      "repo": null,
+      "description": "Compare astronomy-specialized models and release 8B and 70B variants. The study finds that small models can lose benchmark performance after domain adaptation, while higher-quality training data and larger models can mitigate this.",
+      "published": "2024-09-29",
+      "title": "AstroMLab 2: AstroLLaMA-2-70B Model and Benchmarking Specialised LLMs for Astronomy"
+    },
+    {
+      "name": "AstroLLaMA-Chat",
+      "category": "Literature & retrieval",
+      "arxiv": "2401.01916",
+      "repo": null,
+      "description": "Continue pretraining on astronomy paper sections and fine-tune on domain-specific dialogue to produce a conversational assistant. The initial report presents qualitative results and leaves comprehensive benchmarking for later work.",
+      "links": [
+        {
+          "label": "Models",
+          "url": "https://huggingface.co/universeTBD"
+        }
+      ],
+      "published": "2024-01-03",
+      "title": "AstroLLaMA-Chat: Scaling AstroLLaMA with Conversational and Diverse Datasets"
     },
     {
       "name": "AstroMLab astronomy benchmark",
@@ -400,6 +484,25 @@
       "citations": 2,
       "citations_checked": "2026-12-04",
       "title": "AstroRAG -- A Pagerank-Based Retrieval-Augmented Generation Pipeline for Question Answering in Astronomy"
+    },
+    {
+      "name": "AstroSage-70B",
+      "category": "Literature & retrieval",
+      "arxiv": "2505.17592",
+      "repo": null,
+      "description": "Adapt Llama-3.1-70B with continued pretraining, supervised reasoning traces and model merging. The resulting astronomy assistant scores 89.0% on a validated subset of AstroMLab-1.",
+      "published": "2025-05-23",
+      "title": "AstroMLab 4: Benchmark-Topping Performance in Astronomy Q&A with a 70B-Parameter Domain-Specialized Reasoning Model"
+    },
+    {
+      "name": "AstroSage-8B",
+      "category": "Literature & retrieval",
+      "arxiv": "2411.09012",
+      "repo": null,
+      "description": "Train an astronomy assistant on research literature and synthetic question-answer pairs. The released 8B model scores 80.9% on the AstroMLab-1 astronomy benchmark, comparable to GPT-4o in that evaluation.",
+      "published": "2024-11-13",
+      "journal_doi": "10.1038/s41598-025-97131-y",
+      "title": "AstroMLab 3: Achieving GPT-4o Level Performance in Astronomy with a Specialized 8B-Parameter Large Language Model"
     },
     {
       "name": "AstroTutor",
@@ -452,6 +555,18 @@
       "stars": 1,
       "stars_checked": "2026-12-04",
       "title": "A semi-autonomous multi-agent pipeline for high-energy astrophysics research with enforced provenance and verifiable self-extension"
+    },
+    {
+      "name": "AutoCFD",
+      "category": "Computation & experiments",
+      "arxiv": "2504.09602",
+      "repo": "YYgroup/AutoCFD",
+      "description": "Fine-tune Qwen2.5-7B-Instruct on natural-language and OpenFOAM configuration pairs, then run simulations with automated checking and correction. The reported evaluation covers 21 flow cases.",
+      "published": "2025-04-13",
+      "journal_doi": "10.1016/j.taml.2025.100594",
+      "stars": 58,
+      "stars_checked": "2026-12-04",
+      "title": "Fine-tuning a Large Language Model for Automating Computational Fluid Dynamics Simulations"
     },
     {
       "name": "AutoPDEBench",
@@ -791,6 +906,18 @@
       "title": "CosmoAgent: AI Agent for Theoretical Cosmology"
     },
     {
+      "name": "cosmosage",
+      "category": "Literature & retrieval",
+      "arxiv": "2407.04420",
+      "repo": "tijmen/cosmosage",
+      "description": "Continue pretraining and assistant-tune open-weight language models on cosmology textbooks, papers and generated questions. The work releases model parameters and code and evaluates cosmology question answering.",
+      "published": "2024-07-05",
+      "journal_doi": "10.1016/j.ascom.2025.100934",
+      "stars": 28,
+      "stars_checked": "2026-12-04",
+      "title": "cosmosage: A Natural-Language Assistant for Cosmologists"
+    },
+    {
       "name": "CP-Agent",
       "category": "Computation & experiments",
       "arxiv": "2609.31790",
@@ -814,6 +941,15 @@
       "stars": 100,
       "stars_checked": "2026-12-04",
       "title": "Probing the Critical Point (CritPt) of AI Reasoning: a Frontier Physics Research Benchmark"
+    },
+    {
+      "name": "Decoupled physical modeling",
+      "category": "Computation & experiments",
+      "arxiv": "2608.22126",
+      "repo": null,
+      "description": "Train models to construct explicit physical representations before mathematical execution using supervised fine-tuning and rubric-based reinforcement learning. The approach improves results on PhysReason, PhyX and SeePhys relative to the reported GRPO baseline.",
+      "published": "2026-08-22",
+      "title": "Decoupled Physical Modeling and Execution for Physics Reasoning"
     },
     {
       "name": "DeepSurvey",
@@ -1051,6 +1187,24 @@
       "title": "FeynmanBench: Benchmarking Multimodal LLMs on Diagrammatic Physics Reasoning"
     },
     {
+      "name": "FeynTune",
+      "category": "Literature & retrieval",
+      "arxiv": "2508.03716",
+      "repo": "Paul-Richmond/FeynTune",
+      "description": "Adapt Llama-3.1-8B with LoRA on combinations of hep-th, hep-ph and gr-qc abstracts. Twenty variants improve on the base model in abstract completion; the paper does not establish improved document embeddings.",
+      "links": [
+        {
+          "label": "LoRA adapters",
+          "url": "https://huggingface.co/LLMsForHepth/models"
+        }
+      ],
+      "published": "2025-07-24",
+      "journal_doi": "10.1088/2632-2153/ae47bb",
+      "stars": 3,
+      "stars_checked": "2026-12-04",
+      "title": "FeynTune: Large Language Models for High-Energy Theory"
+    },
+    {
       "name": "Flowracle",
       "title": "Probabilistic Seasonal Streamflow Forecasting Across California's Snow-Fed Basins through Agentic Discovery",
       "category": "Research agents",
@@ -1226,6 +1380,15 @@
       "citations": 0,
       "citations_checked": "2026-12-04",
       "title": "HALO: A Physics-Aware LLM Agent Framework for Nanophotonic Design"
+    },
+    {
+      "name": "hep-th literature analysis",
+      "category": "Literature & retrieval",
+      "arxiv": "1807.00735",
+      "repo": null,
+      "description": "Train Word2Vec on titles from five high-energy and mathematical physics arXiv categories to analyze terminology and differences between fields. The study also tests classification of formal versus phenomenological research.",
+      "published": "2018-06-27",
+      "title": "hep-th"
     },
     {
       "name": "HEPLocalAgent",
@@ -1966,6 +2129,15 @@
       "title": "OPTIAGENT: A Physics-Driven Agentic Framework for Automated Optical Design"
     },
     {
+      "name": "OraclePhys",
+      "category": "Benchmarks",
+      "arxiv": "2608.17162",
+      "repo": null,
+      "description": "Use a finite-element oracle to grade structural-mechanics answers and counterfactuals. Controlled fine-tuning experiments compare supervision formats and verifier roles to test what physical capabilities a model learns.",
+      "published": "2026-08-17",
+      "title": "OraclePhys: A Systematic Framework for LLM Fine-Tuning on Structural Mechanics"
+    },
+    {
       "name": "ORKG ASK",
       "category": "Literature & retrieval",
       "arxiv": "2512.16425",
@@ -1977,6 +2149,17 @@
       "citations": 4,
       "citations_checked": "2026-12-04",
       "title": "Introducing ORKG ASK: an AI-driven Scholarly Literature Search and Exploration System Taking a Neuro-Symbolic Approach"
+    },
+    {
+      "name": "PACuna",
+      "category": "Literature & retrieval",
+      "arxiv": "2310.19106",
+      "repo": "sulcantonin/LLM_NeuralIPS23",
+      "description": "Build an accelerator-physics assistant with automated collection of technical texts and generated question-answer data, followed by LoRA training. Accelerator experts assess its answers to facility-specific questions.",
+      "published": "2023-10-29",
+      "stars": 4,
+      "stars_checked": "2026-12-04",
+      "title": "PACuna: Automated Fine-Tuning of Language Models for Particle Accelerators"
     },
     {
       "name": "PaperPilot",
@@ -2103,6 +2286,16 @@
       "title": "PerovAgent: Autonomous Ligand Design for Halide Perovskite Nanocrystals"
     },
     {
+      "name": "Perovskite-R1",
+      "category": "Computation & experiments",
+      "arxiv": "2507.16307",
+      "repo": null,
+      "description": "Fine-tune QwQ-32B on perovskite research and generated reasoning examples to propose precursor additives and defect-passivation strategies. The paper reports experimental validation of selected proposals.",
+      "published": "2025-07-22",
+      "journal_doi": "10.1038/s43246-026-01099-9",
+      "title": "Perovskite-R1: a domain-specialized large language model for intelligent discovery of precursor additives and experimental design"
+    },
+    {
       "name": "PhIDO",
       "category": "Computation & experiments",
       "arxiv": "2508.14123",
@@ -2159,6 +2352,22 @@
       "citations": 1,
       "citations_checked": "2026-12-04",
       "title": "PHYRD: A Living Benchmark for Reproducing and Extending Theoretical Physics Research"
+    },
+    {
+      "name": "PhysBERT",
+      "category": "Literature & retrieval",
+      "arxiv": "2408.09574",
+      "repo": null,
+      "description": "Train a physics-specific text encoder on 1.2 million papers and contrastive supervision. It improves physics literature retrieval, category clustering and citation classification, and is evaluated after further specialization to physics subdomains.",
+      "links": [
+        {
+          "label": "Models and datasets",
+          "url": "https://huggingface.co/collections/thellert/physbert"
+        }
+      ],
+      "published": "2024-08-18",
+      "journal_doi": "10.1063/5.0238090",
+      "title": "PhysBERT: A Text Embedding Model for Physics Scientific Literature"
     },
     {
       "name": "PhySciBench",
@@ -2391,6 +2600,24 @@
       "citations": 2,
       "citations_checked": "2026-12-04",
       "title": "Grading the Unspoken: Evaluating Tacit Reasoning in Quantum Field Theory and String Theory with LLMs"
+    },
+    {
+      "name": "QFT reasoning fine-tuning",
+      "category": "Computation & experiments",
+      "arxiv": "2604.18936",
+      "repo": "nswood/VerifiableTPData",
+      "description": "Compare supervised fine-tuning and reinforcement learning on verifiable quantum field theory problems. Both improve the base reasoning model, with reinforcement learning transferring better to the reported human-adapted tasks.",
+      "links": [
+        {
+          "label": "Training data",
+          "url": "https://huggingface.co/datasets/nswoodard/VerifiableQFT"
+        }
+      ],
+      "published": "2026-04-21",
+      "journal_doi": "10.1088/2632-2153/aea39e",
+      "stars": 4,
+      "stars_checked": "2026-12-04",
+      "title": "Fine-Tuning Small Reasoning Models for Quantum Field Theory"
     },
     {
       "name": "QFT-Bench",
@@ -2786,6 +3013,17 @@
       "title": "Agentic Exploration of Physics Models"
     },
     {
+      "name": "SciNCL",
+      "category": "Literature & retrieval",
+      "arxiv": "2202.06671",
+      "repo": "malteos/scincl",
+      "description": "Use citation-graph neighborhoods to sample difficult positive and negative examples for scientific paper embeddings. The resulting model improves on prior representations on SciDocs.",
+      "published": "2022-02-14",
+      "stars": 81,
+      "stars_checked": "2026-12-04",
+      "title": "Neighborhood Contrastive Learning for Scientific Document Representations with Citation Embeddings"
+    },
+    {
       "name": "SciNets",
       "category": "Literature & retrieval",
       "arxiv": "2601.09727",
@@ -2945,6 +3183,28 @@
       "stars": 8,
       "stars_checked": "2026-12-04",
       "title": "Solver Agent: an Agentic AI Framework for Theoretical Physics Computations Applied to F-theory Uplifts of O3-planes and S-folds"
+    },
+    {
+      "name": "SPECTER",
+      "category": "Literature & retrieval",
+      "arxiv": "2004.07180",
+      "repo": "allenai/specter",
+      "description": "Encode scientific papers using citation-informed training for document similarity, recommendation and classification. The paper introduces SciDocs to evaluate scientific document representations across seven tasks.",
+      "published": "2020-04-15",
+      "stars": 597,
+      "stars_checked": "2026-12-04",
+      "title": "SPECTER: Document-level Representation Learning using Citation-informed Transformers"
+    },
+    {
+      "name": "SPECTER2 / SciRepEval",
+      "category": "Benchmarks",
+      "arxiv": "2211.13308",
+      "repo": "allenai/SPECTER2",
+      "description": "Evaluate scientific document embeddings on 24 tasks spanning classification, regression, ranking and search. The released SPECTER2 models use task-specific adapters to produce different representations of the same paper.",
+      "published": "2022-11-23",
+      "stars": 146,
+      "stars_checked": "2026-12-04",
+      "title": "SciRepEval: A Multi-Format Benchmark for Scientific Document Representations"
     },
     {
       "name": "Spintronics context provisioning",
