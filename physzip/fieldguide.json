@@ -1257,6 +1257,18 @@
       "title": "EAA: Automating materials characterization with vision language model agents"
     },
     {
+      "name": "Experimental quantum-system model discovery",
+      "category": "Research agents",
+      "arxiv": "2611.00620",
+      "repo": null,
+      "description": "Give an agent a description of a cavity-QED experiment and have it propose Hamiltonian or Lindbladian models, build analysis code and rank hypotheses against data from three published color-center experiments. Repeated runs showed that most variation came from research-plan generation rather than the numerical analysis.",
+      "published": "2026-10-31",
+      "openalex": "https://openalex.org/W7225181855",
+      "citations": 1,
+      "citations_checked": "2026-12-06",
+      "title": "Discovering Models for Experimental Quantum Systems with Agentic AI"
+    },
+    {
       "name": "FA-Agent",
       "category": "Computation & experiments",
       "arxiv": "2611.06555",
@@ -3028,6 +3040,19 @@
       "title": "Retrieval-Augmented Question Answering over Scientific Literature for the Electron-Ion Collider"
     },
     {
+      "name": "Re4",
+      "category": "Computation & experiments",
+      "arxiv": "2508.20729",
+      "repo": null,
+      "description": "Turn a natural-language scientific-computing problem into executable code through consultant, programmer and reviewer roles. Tests on PDEs, flow past a cylinder, ill-conditioned systems and data-driven physical analysis measured higher execution success and fewer non-physical solutions than single-model baselines.",
+      "published": "2025-08-28",
+      "journal_doi": "10.1088/2632-2153/aebb8b",
+      "openalex": "https://openalex.org/W4414449432",
+      "citations": 5,
+      "citations_checked": "2026-12-06",
+      "title": "Re4: Scientific Computing Agent with Rewriting, Resolution, Review and Revision"
+    },
+    {
       "name": "Reasoning With a Star",
       "category": "Benchmarks",
       "arxiv": "2511.20694",
@@ -3195,6 +3220,18 @@
       "stars": 189,
       "stars_checked": "2026-12-06",
       "title": "ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery"
+    },
+    {
+      "name": "Scientific search-agent failure audit",
+      "category": "Literature & retrieval",
+      "arxiv": "2609.38670",
+      "repo": null,
+      "description": "Audit whether a scientific-search agent encountered, inspected or ignored the target paper before producing an answer. On 540 AutoResearchBench Deep questions, the checkpoints separated retrieval exposure failures from post-inspection reasoning failures that a single accuracy score hides.",
+      "published": "2026-09-29",
+      "openalex": "https://openalex.org/W7215027815",
+      "citations": 0,
+      "citations_checked": "2026-12-06",
+      "title": "Where Scientific Search Agents Fail: Decision-Checkpoint Auditing of Exposure and Inspection Attempts"
     },
     {
       "name": "SciExplorer",
